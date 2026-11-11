@@ -6,6 +6,16 @@ class Http
     private int $timeout = 30;
     private ?string $token = null;
     
+    
+    private bool $asForm = false;
+    
+    public function asForm(bool $asForm = true): self
+    {
+        $this->asForm = $asForm;
+        return $this;
+    }
+    
+  
     public function setHeader(string $header): self
     {
         $this->headers[] = $header;
@@ -24,9 +34,13 @@ class Http
         
         $headers = array_merge(['Accept: application/json'], $this->headers);
         
-        if ($data !== null) {
-            $headers[] = 'Content-Type: application/json';
-        }
+          // Dentro de request(), reemplaza:
+          if ($data !== null) {
+              $opciones[CURLOPT_POSTFIELDS] = $this->asForm
+                  ? http_build_query($data)
+                  : json_encode($data);
+          }
+          
         
         if ($this->token) {
             $headers[] = "Authorization: Bearer {$this->token}";

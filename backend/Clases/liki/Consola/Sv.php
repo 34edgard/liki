@@ -1,4 +1,7 @@
 <?php
+namespace Liki\Consola;
+use InvalidArgumentException;
+use RuntimeException;
 
 class Sv
 {
@@ -11,7 +14,7 @@ class Sv
      * @return bool           Devuelve true si el comando se ejecutó sin errores evidentes.
      */
     public function start(string $host = 'localhost', int $port = 8000, string $docRoot = '.'): bool
-    {
+    { $host = $host != '' ? $host : 'localhost';
         // Validación básica para evitar inyección de comandos en el host.
         if (!filter_var($host, FILTER_VALIDATE_DOMAIN, FILTER_FLAG_HOSTNAME) && $host !== 'localhost') {
             // Permitir IPs explícitamente.
@@ -55,6 +58,4 @@ class Sv
 }
 
 
-$sv = new Sv();
-$sv->start('127.0.0.1', 8080, __DIR__ . '/');
-echo "Servidor iniciado (o intentado) en http://127.0.0.1:8080\n";
+

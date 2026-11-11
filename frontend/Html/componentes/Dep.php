@@ -80,7 +80,7 @@
                 <div 
                 
                 class="tab-pane active" id="editor" role="tabpanel">
-                <iframe src="/pheditor.php" style="width:100%; height:600px; border:none;"></iframe>
+                <iframe src="/pheditor" style="width:100%; height:600px; border:none;"></iframe>
                     
 
                 </div>

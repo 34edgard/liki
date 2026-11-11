@@ -1,5 +1,6 @@
 <?php
 namespace Liki\Consola;
+use Liki\Database\ConsultasBD;
 use mysqli;
 use Exception;
 /**
@@ -44,33 +45,11 @@ class MySQLToSQLiteExporter
         'set' => 'TEXT'
     ];
     
-    public function __construct($mysql_config, $sqlite_file)
+    public function __construct()
     {
-        $this->sqlite_file = $sqlite_file;
-        
-        try {
-            // Conectar a MySQL
-            $this->mysql_conn = new mysqli(
-                $mysql_config['host'],
-                $mysql_config['user'],
-                $mysql_config['password'],
-                $mysql_config['database']
-            );
-            
-            if ($this->mysql_conn->connect_error) {
-                throw new Exception("Error de conexión MySQL: " . $this->mysql_conn->connect_error);
-            }
-            
-            $this->mysql_conn->set_charset("utf8mb4");
-            echo "✓ Conectado a MySQL\n";
-            
-            // Crear/abrir SQLite
-            $this->sqlite_conn = new SQLite3($this->sqlite_file);
-            echo "✓ Conectado a SQLite: {$this->sqlite_file}\n";
-            
-        } catch (Exception $e) {
-            die("Error: " . $e->getMessage() . "\n");
-        }
+    
+            $this->conn = new ConsultasBD();
+
     }
     
     // Convertir tipo de dato MySQL a SQLite
@@ -91,15 +70,15 @@ class MySQLToSQLiteExporter
     public function exportTables()
     {
         // Obtener todas las tablas
-        $tables_result = $this->mysql_conn->query("SHOW TABLES");
+        $tables_result = $this->conn->consultarRegistro("SHOW TABLES");
         
         if (!$tables_result) {
             throw new Exception("Error obteniendo tablas");
         }
         
-        $table_count = 0;
         
-        while ($row = $tables_result->fetch_row()) {
+        
+        foreach($tables_result ?? [] as $row) {
             $table_name = $row[0];
             echo "\n📋 Exportando tabla: {$table_name}\n";
             
@@ -112,7 +91,7 @@ class MySQLToSQLiteExporter
             // Exportar datos
             $this->exportTableData($table_name);
             
-            $table_count++;
+            
         }
         
         echo "\n✅ Exportación completada. {$table_count} tabla(s) exportada(s).\n";
@@ -125,9 +104,9 @@ class MySQLToSQLiteExporter
         $primary_keys = [];
         
         // Obtener información de columnas
-        $columns_result = $this->mysql_conn->query("DESCRIBE `{$table_name}`");
+        $columns_result = $this->conn->consultarRegistro("DESCRIBE `{$table_name}`");
         
-        while ($col = $columns_result->fetch_assoc()) {
+        foreach($columns_result ?? [] as $col) {
             $columns[] = [
                 'name' => $col['Field'],
                 'type' => $this->mapDataType($col['Type']),
@@ -310,8 +289,8 @@ class MySQLToSQLiteExporter
     // Cerrar conexiones
     public function close()
     {
-        if ($this->mysql_conn) {
-            $this->mysql_conn->close();
+        if ($this->conn) {
+            $this->conn = null;
         }
         if ($this->sqlite_conn) {
             $this->sqlite_conn->close();

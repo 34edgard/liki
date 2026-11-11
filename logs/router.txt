@@ -10,471 +10,6 @@ parametros:
 
 -------------
 url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php?pheditor_password=admin
-metodo: GET
-parametros: pheditor_password 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
 metodo: POST
 parametros: pheditor_password 
 
@@ -504,124 +39,19 @@ metodo: GET
 parametros: path 
 
 -------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
 url: /pheditor.php?path=
 metodo: GET
 parametros: path 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php?path=
-metodo: GET
-parametros: path 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php?path=
-metodo: GET
-parametros: path 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php?path=
-metodo: GET
-parametros: path 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php?path=
-metodo: GET
-parametros: path 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php?path=
-metodo: GET
-parametros: path 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php?path=
-metodo: GET
-parametros: path 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php?path=
-metodo: GET
-parametros: path 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php?path=
-metodo: GET
-parametros: path 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php?path=
-metodo: GET
-parametros: path 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
 
 -------------
 url: /pheditor.php
 metodo: POST
-parametros: pheditor_password 
+parametros: action token file 
 
 -------------
 url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
+metodo: POST
+parametros: action token file data 
 
 -------------
 url: /pheditor.php?path=
@@ -630,8 +60,63 @@ parametros: path
 
 -------------
 url: /pheditor.php
+metodo: POST
+parametros: action token file 
+
+-------------
+url: /pheditor.php
+metodo: POST
+parametros: action token file data 
+
+-------------
+url: /pheditor.php
+metodo: POST
+parametros: action token path name 
+
+-------------
+url: /pheditor.php?path=
 metodo: GET
-parametros: 
+parametros: path 
+
+-------------
+url: /pheditor.php
+metodo: POST
+parametros: action token file 
+
+-------------
+url: /pheditor.php
+metodo: POST
+parametros: action token file 
+
+-------------
+url: /pheditor.php
+metodo: POST
+parametros: action token path 
+
+-------------
+url: /pheditor.php?path=
+metodo: GET
+parametros: path 
+
+-------------
+url: /pheditor.php
+metodo: POST
+parametros: action token file 
+
+-------------
+url: /pheditor.php
+metodo: POST
+parametros: action token file 
+
+-------------
+url: /pheditor.php
+metodo: POST
+parametros: action token file 
+
+-------------
+url: /pheditor.php?logout=b7edadd5be318c89e4d5e6cfc68223f603e250f653d8241a631e3afdc975d419
+metodo: GET
+parametros: logout 
 
 -------------
 url: /pheditor.php
@@ -649,149 +134,19 @@ metodo: GET
 parametros: 
 
 -------------
-url: /pheditor.php
+url: /pheditor
 metodo: GET
 parametros: 
 
 -------------
-url: /pheditor.php
+url: /pheditor
 metodo: GET
 parametros: 
 
 -------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
+url: /pheditor/login
+metodo: POST
+parametros: pheditor_password 
 
 -------------
 url: 
@@ -799,367 +154,67 @@ metodo:
 parametros: 
 
 -------------
-url: /pheditor.php
+url: /pheditor
 metodo: GET
 parametros: 
 
 -------------
-url: /pheditor.php
+url: /pheditor
 metodo: GET
 parametros: 
 
 -------------
-url: /pheditor.php
+url: /pheditor
+metodo: GET
+parametros: 
+
+-------------
+url: /pheditor
+metodo: GET
+parametros: 
+
+-------------
+url: /pheditor
+metodo: GET
+parametros: 
+
+-------------
+url: /pheditor
+metodo: GET
+parametros: 
+
+-------------
+url: /pheditor
+metodo: GET
+parametros: 
+
+-------------
+url: /pheditor
+metodo: GET
+parametros: 
+
+-------------
+url: /pheditor/logout?logout=13b80ffaf39a29e8c27ec7a2c273558cad7304254dbd6eff2eba9c996de906f5
+metodo: GET
+parametros: logout 
+
+-------------
+url: /pheditor
+metodo: GET
+parametros: 
+
+-------------
+url: /pheditor/login
 metodo: POST
 parametros: pheditor_password 
 
 -------------
-url: /pheditor.php
+url: /pheditor
 metodo: GET
 parametros: 
 
 -------------
-url: /pheditor.php
+url: /pheditor/logout?logout=b1cbb1c1e55d26236b90fa2365ea2bb1630b86d3988aab7a729e76f7ad83e8ca
 metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php?path=
-metodo: GET
-parametros: path 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php?path=
-metodo: GET
-parametros: path 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
-
--------------
-url: /pheditor.php
-metodo: GET
-parametros: 
+parametros: logout 
 

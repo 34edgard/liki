@@ -15,8 +15,8 @@ return new class extends  ManejadorBase {
 
 if(!AuthMiddleware::isAdmin()) $where = ['cedula'=>$_SESSION["cedula"]];
 
-  $db = new FlowDB('Usuario');
-  $lista_usuarios =  $db //->tabla('usuario')
+  $db = new FlowDB();
+  $lista_usuarios =  $db->tabla('usuario')
     ->campos(['usuario.cedula','usuario.nombres','usuario.apellidos','correo.email as correo','usuario.estado'])
     ->innerJoin('correo','usuario.id_correo = correo.id_correo')
     ->get($where);

@@ -1,86 +1,120 @@
 <?php
 
 namespace Liki\Coroutines;
+
 use Generator;
+use SplQueue;
+use RuntimeException;
 
 /**
- * Clase Channel - Canal de comunicación entre corrutinas
+ * Clase Channel - Canal de comunicación entre corrutinas.
+ *
+ * Modelo cooperativo por polling: send()/receive() ceden control
+ * hasta que la operación puede completarse.
+ *
+ * Capacidad 0 => rendezvous (un sender espera a que llegue un receiver y viceversa).
  */
-class Channel {
-    private $queue;
-    private $capacity;
-    private $waitingSenders = [];
-    private $waitingReceivers = [];
-    
-    public function __construct(int $capacity = 0) {
+class Channel
+{
+    /** @var SplQueue */
+    private SplQueue $queue;
+
+    /** @var int */
+    private int $capacity;
+
+    /** @var bool */
+    private bool $closed = false;
+
+    public function __construct(int $capacity = 0)
+    {
+        if ($capacity < 0) {
+            throw new \InvalidArgumentException('Capacity must be >= 0');
+        }
         $this->capacity = $capacity;
-        $this->queue = new \SplQueue();
+        $this->queue = new SplQueue();
     }
-    
+
     /**
-     * Envía un valor al canal
+     * Envía un valor al canal.
+     *
+     * - Capacidad > 0: bloquea mientras la cola esté llena.
+     * - Capacidad 0:   espera a que haya hueco (rendezvous).
+     *
+     * @return Generator<void>
      */
-    public function send($value): Generator {
-        // Si hay capacidad o hay receptores esperando
-        if ($this->capacity === 0 || count($this->queue) < $this->capacity) {
-            $this->queue->enqueue($value);
-            
-            // Notificar a receptores en espera
-            if (!empty($this->waitingReceivers)) {
-                $receiver = array_shift($this->waitingReceivers);
-                $receiver($this->queue->dequeue());
+    public function send($value): Generator
+    {
+        while (true) {
+            if ($this->closed) {
+                throw new RuntimeException('Cannot send on a closed channel');
             }
-            
-            return;
+
+            // ¿Hay hueco? En capacity 0, "hueco" = cola vacía (rendezvous).
+            if ($this->queue->count() < $this->capacity || $this->capacity === 0) {
+                // En capacity 0 no encolamos: esperamos a un receiver.
+                if ($this->capacity === 0) {
+                    // Ceder hasta que alguien recoja (la cola esté vacía y haya demanda)
+                    // Para simplificar en modelo polling: encolamos y cedemos hasta que se vacíe.
+                    $this->queue->enqueue($value);
+                    while (!$this->queue->isEmpty()) {
+                        if ($this->closed) {
+                            return; // el valor queda descartado
+                        }
+                        yield;
+                    }
+                    return;
+                }
+
+                $this->queue->enqueue($value);
+                return;
+            }
+
+            // Cola llena: esperar hueco
+            yield;
         }
-        
-        // Esperar hasta que haya capacidad
-        while (count($this->queue) >= $this->capacity) {
-            yield; // Ceder control
-        }
-        
-        $this->queue->enqueue($value);
     }
-    
+
     /**
-     * Recibe un valor del canal
+     * Recibe un valor del canal.
+     *
+     * @return Generator<mixed>
      */
-    public function receive(): Generator {
-        if (!$this->queue->isEmpty()) {
-            return $this->queue->dequeue();
+    public function receive(): Generator
+    {
+        while (true) {
+            if (!$this->queue->isEmpty()) {
+                return $this->queue->dequeue();
+            }
+
+            if ($this->closed) {
+                return null; // canal cerrado y vacío => null (EOF)
+            }
+
+            yield; // esperar a que llegue algo o se cierre
         }
-        
-        // Esperar hasta que haya un valor
-        while ($this->queue->isEmpty()) {
-            yield; // Ceder control
-        }
-        
-        return $this->queue->dequeue();
     }
-    
+
     /**
-     * Cierra el canal
+     * Cierra el canal. Los receivers pendientes recibirán null.
      */
-    public function close(): void {
-        // Notificar a todos los waiters
-        foreach ($this->waitingReceivers as $receiver) {
-            $receiver(null); // Enviar null para indicar cierre
-        }
-        
-        foreach ($this->waitingSenders as $sender) {
-            $sender(false); // Indicar fallo en envío
-        }
-        
-        $this->waitingReceivers = [];
-        $this->waitingSenders = [];
+    public function close(): void
+    {
+        $this->closed = true;
     }
-    
+
     /**
-     * Verifica si el canal está cerrado
+     * Indica si el canal está cerrado.
      */
-    public function isClosed(): bool {
-        return false; // Simplificado para el ejemplo
+    public function isClosed(): bool
+    {
+        return $this->closed;
+    }
+
+    /**
+     * Nº de elementos en cola (útil para tests).
+     */
+    public function size(): int
+    {
+        return $this->queue->count();
     }
 }
-
-

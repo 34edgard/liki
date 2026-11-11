@@ -2053,3 +2053,1698 @@ url: /htmx/js
 El proceso tomó: 0.036387 segundos.
 Memoria usada: 0.35 MB
 
+------------------------------------
+url: /index.php
+El proceso tomó: 0.055157 segundos.
+Memoria usada: 0.29 MB
+
+------------------------------------
+url: /LoadComponets/js
+El proceso tomó: 0.024829 segundos.
+Memoria usada: 0.21 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.026215 segundos.
+Memoria usada: 0.27 MB
+
+------------------------------------
+url: /repuestas/js
+El proceso tomó: 0.027121 segundos.
+Memoria usada: 0.22 MB
+
+------------------------------------
+url: /iniciar/sesion
+El proceso tomó: 1.343265 segundos.
+Memoria usada: 0.36 MB
+
+------------------------------------
+url: /inicio
+El proceso tomó: 0.043482 segundos.
+Memoria usada: 0.41 MB
+
+------------------------------------
+url: /estilos/css
+El proceso tomó: 0.026534 segundos.
+Memoria usada: 0.3 MB
+
+------------------------------------
+url: /LoadComponets/js
+El proceso tomó: 0.026661 segundos.
+Memoria usada: 0.3 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.028409 segundos.
+Memoria usada: 0.36 MB
+
+------------------------------------
+url: /Administrar
+El proceso tomó: 0.036469 segundos.
+Memoria usada: 0.44 MB
+
+------------------------------------
+url: /dep/css
+El proceso tomó: 0.031442 segundos.
+Memoria usada: 0.31 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.033945 segundos.
+Memoria usada: 0.36 MB
+
+------------------------------------
+url: /dep/js
+El proceso tomó: 0.034612 segundos.
+Memoria usada: 0.3 MB
+
+------------------------------------
+url: /usuario/rol?rol=
+El proceso tomó: 0.084186 segundos.
+Memoria usada: 0.5 MB
+
+------------------------------------
+url: /rs/
+El proceso tomó: 0.03044 segundos.
+Memoria usada: 0.26 MB
+
+------------------------------------
+url: /rendimiento/
+El proceso tomó: 0.035782 segundos.
+Memoria usada: 0.26 MB
+
+------------------------------------
+url: /testing/rutas
+El proceso tomó: 0.035099 segundos.
+Memoria usada: 0.29 MB
+
+------------------------------------
+url: /bdSQLWeb/tablas
+El proceso tomó: 0.036473 segundos.
+Memoria usada: 0.28 MB
+
+------------------------------------
+url: /pages
+El proceso tomó: 0.027804 segundos.
+Memoria usada: 0.26 MB
+
+------------------------------------
+url: /Terminal/interfaz
+El proceso tomó: 0.035731 segundos.
+Memoria usada: 0.3 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.035842 segundos.
+Memoria usada: 0.36 MB
+
+------------------------------------
+url: /Administrar
+El proceso tomó: 0.045259 segundos.
+Memoria usada: 0.44 MB
+
+------------------------------------
+url: /dep/css
+El proceso tomó: 0.059645 segundos.
+Memoria usada: 0.31 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.056612 segundos.
+Memoria usada: 0.36 MB
+
+------------------------------------
+url: /dep/js
+El proceso tomó: 0.03903 segundos.
+Memoria usada: 0.3 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.071204 segundos.
+Memoria usada: 0.36 MB
+
+------------------------------------
+url: /usuario/rol?rol=
+El proceso tomó: 0.091586 segundos.
+Memoria usada: 0.5 MB
+
+------------------------------------
+url: /usuario/list
+El proceso tomó: 0.070614 segundos.
+Memoria usada: 0.44 MB
+
+------------------------------------
+url: /rs/
+El proceso tomó: 0.052588 segundos.
+Memoria usada: 0.26 MB
+
+------------------------------------
+url: /rendimiento/
+El proceso tomó: 0.042549 segundos.
+Memoria usada: 0.26 MB
+
+------------------------------------
+url: /testing/rutas
+El proceso tomó: 0.02982 segundos.
+Memoria usada: 0.29 MB
+
+------------------------------------
+url: /bdSQLWeb/tablas
+El proceso tomó: 0.035477 segundos.
+Memoria usada: 0.28 MB
+
+------------------------------------
+url: /pages
+El proceso tomó: 0.026924 segundos.
+Memoria usada: 0.26 MB
+
+------------------------------------
+url: /Terminal/interfaz
+El proceso tomó: 0.032009 segundos.
+Memoria usada: 0.3 MB
+
+------------------------------------
+url: /usuario/cambiarEstadoUsuario?cambiarEstadoUsuario&ci=309309
+El proceso tomó: 0.106387 segundos.
+Memoria usada: 0.56 MB
+
+------------------------------------
+url: /usuario/cambiarEstadoUsuario?cambiarEstadoUsuario&ci=309309
+El proceso tomó: 0.100372 segundos.
+Memoria usada: 0.56 MB
+
+------------------------------------
+url: /Administrar
+El proceso tomó: 0.040869 segundos.
+Memoria usada: 0.44 MB
+
+------------------------------------
+url: /dep/css
+El proceso tomó: 0.055809 segundos.
+Memoria usada: 0.31 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.061381 segundos.
+Memoria usada: 0.36 MB
+
+------------------------------------
+url: /dep/js
+El proceso tomó: 0.049762 segundos.
+Memoria usada: 0.3 MB
+
+------------------------------------
+url: /usuario/rol?rol=
+El proceso tomó: 0.093289 segundos.
+Memoria usada: 0.5 MB
+
+------------------------------------
+url: /usuario/list
+El proceso tomó: 0.075478 segundos.
+Memoria usada: 0.44 MB
+
+------------------------------------
+url: /rs/
+El proceso tomó: 0.050704 segundos.
+Memoria usada: 0.27 MB
+
+------------------------------------
+url: /rendimiento/
+El proceso tomó: 0.038785 segundos.
+Memoria usada: 0.27 MB
+
+------------------------------------
+url: /testing/rutas
+El proceso tomó: 0.031556 segundos.
+Memoria usada: 0.29 MB
+
+------------------------------------
+url: /bdSQLWeb/tablas
+El proceso tomó: 0.037583 segundos.
+Memoria usada: 0.28 MB
+
+------------------------------------
+url: /pages
+El proceso tomó: 0.027456 segundos.
+Memoria usada: 0.27 MB
+
+------------------------------------
+url: /Terminal/interfaz
+El proceso tomó: 0.033009 segundos.
+Memoria usada: 0.3 MB
+
+------------------------------------
+url: /Administrar
+El proceso tomó: 0.060535 segundos.
+Memoria usada: 0.44 MB
+
+------------------------------------
+url: /dep/css
+El proceso tomó: 0.051676 segundos.
+Memoria usada: 0.31 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.046233 segundos.
+Memoria usada: 0.36 MB
+
+------------------------------------
+url: /dep/js
+El proceso tomó: 0.037603 segundos.
+Memoria usada: 0.31 MB
+
+------------------------------------
+url: /usuario/rol?rol=
+El proceso tomó: 0.069452 segundos.
+Memoria usada: 0.51 MB
+
+------------------------------------
+url: /usuario/list
+El proceso tomó: 0.060509 segundos.
+Memoria usada: 0.44 MB
+
+------------------------------------
+url: /rs/
+El proceso tomó: 0.031481 segundos.
+Memoria usada: 0.27 MB
+
+------------------------------------
+url: /rendimiento/
+El proceso tomó: 0.042351 segundos.
+Memoria usada: 0.27 MB
+
+------------------------------------
+url: /testing/rutas
+El proceso tomó: 0.041514 segundos.
+Memoria usada: 0.29 MB
+
+------------------------------------
+url: /bdSQLWeb/tablas
+El proceso tomó: 0.042529 segundos.
+Memoria usada: 0.28 MB
+
+------------------------------------
+url: /pages
+El proceso tomó: 0.028849 segundos.
+Memoria usada: 0.27 MB
+
+------------------------------------
+url: /Terminal/interfaz
+El proceso tomó: 0.032542 segundos.
+Memoria usada: 0.3 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.039002 segundos.
+Memoria usada: 0.36 MB
+
+------------------------------------
+url: /Administrar
+El proceso tomó: 0.062599 segundos.
+Memoria usada: 0.44 MB
+
+------------------------------------
+url: /dep/css
+El proceso tomó: 0.040682 segundos.
+Memoria usada: 0.31 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.03824 segundos.
+Memoria usada: 0.36 MB
+
+------------------------------------
+url: /dep/js
+El proceso tomó: 0.044064 segundos.
+Memoria usada: 0.31 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.039247 segundos.
+Memoria usada: 0.36 MB
+
+------------------------------------
+url: /usuario/rol?rol=
+El proceso tomó: 0.085136 segundos.
+Memoria usada: 0.51 MB
+
+------------------------------------
+url: /usuario/list
+El proceso tomó: 0.073098 segundos.
+Memoria usada: 0.44 MB
+
+------------------------------------
+url: /rs/
+El proceso tomó: 0.038484 segundos.
+Memoria usada: 0.27 MB
+
+------------------------------------
+url: /rendimiento/
+El proceso tomó: 0.04179 segundos.
+Memoria usada: 0.27 MB
+
+------------------------------------
+url: /testing/rutas
+El proceso tomó: 0.033543 segundos.
+Memoria usada: 0.29 MB
+
+------------------------------------
+url: /bdSQLWeb/tablas
+El proceso tomó: 0.035361 segundos.
+Memoria usada: 0.28 MB
+
+------------------------------------
+url: /pages
+El proceso tomó: 0.02783 segundos.
+Memoria usada: 0.27 MB
+
+------------------------------------
+url: /Terminal/interfaz
+El proceso tomó: 0.028965 segundos.
+Memoria usada: 0.3 MB
+
+------------------------------------
+url: /Administrar
+El proceso tomó: 0.032315 segundos.
+Memoria usada: 0.44 MB
+
+------------------------------------
+url: /dep/css
+El proceso tomó: 0.034137 segundos.
+Memoria usada: 0.31 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.033848 segundos.
+Memoria usada: 0.36 MB
+
+------------------------------------
+url: /dep/js
+El proceso tomó: 0.032742 segundos.
+Memoria usada: 0.31 MB
+
+------------------------------------
+url: /usuario/rol?rol=
+El proceso tomó: 0.06361 segundos.
+Memoria usada: 0.51 MB
+
+------------------------------------
+url: /usuario/list
+El proceso tomó: 0.05906 segundos.
+Memoria usada: 0.44 MB
+
+------------------------------------
+url: /rs/
+El proceso tomó: 0.031819 segundos.
+Memoria usada: 0.27 MB
+
+------------------------------------
+url: /rendimiento/
+El proceso tomó: 0.037514 segundos.
+Memoria usada: 0.27 MB
+
+------------------------------------
+url: /testing/rutas
+El proceso tomó: 0.034755 segundos.
+Memoria usada: 0.29 MB
+
+------------------------------------
+url: /bdSQLWeb/tablas
+El proceso tomó: 0.036118 segundos.
+Memoria usada: 0.28 MB
+
+------------------------------------
+url: /pages
+El proceso tomó: 0.027843 segundos.
+Memoria usada: 0.27 MB
+
+------------------------------------
+url: /Terminal/interfaz
+El proceso tomó: 0.03091 segundos.
+Memoria usada: 0.31 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.034293 segundos.
+Memoria usada: 0.36 MB
+
+------------------------------------
+url: /Reportes_Planilla/html
+El proceso tomó: 0.030601 segundos.
+Memoria usada: 0.32 MB
+
+------------------------------------
+url: /Reportes_Matricula/html
+El proceso tomó: 0.049236 segundos.
+Memoria usada: 0.32 MB
+
+------------------------------------
+url: /index.php
+El proceso tomó: 0.039807 segundos.
+Memoria usada: 0.42 MB
+
+------------------------------------
+url: /LoadComponets/js
+El proceso tomó: 0.026211 segundos.
+Memoria usada: 0.31 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.02749 segundos.
+Memoria usada: 0.36 MB
+
+------------------------------------
+url: /repuestas/js
+El proceso tomó: 0.027525 segundos.
+Memoria usada: 0.31 MB
+
+------------------------------------
+url: /iniciar/sesion
+El proceso tomó: 1.42032 segundos.
+Memoria usada: 0.49 MB
+
+------------------------------------
+url: /inicio
+El proceso tomó: 0.035564 segundos.
+Memoria usada: 0.42 MB
+
+------------------------------------
+url: /estilos/css
+El proceso tomó: 0.026899 segundos.
+Memoria usada: 0.31 MB
+
+------------------------------------
+url: /LoadComponets/js
+El proceso tomó: 0.027855 segundos.
+Memoria usada: 0.31 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.0295 segundos.
+Memoria usada: 0.36 MB
+
+------------------------------------
+url: /Administrar
+El proceso tomó: 0.03428 segundos.
+Memoria usada: 0.45 MB
+
+------------------------------------
+url: /dep/css
+El proceso tomó: 0.026606 segundos.
+Memoria usada: 0.32 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.029839 segundos.
+Memoria usada: 0.36 MB
+
+------------------------------------
+url: /dep/js
+El proceso tomó: 0.026251 segundos.
+Memoria usada: 0.31 MB
+
+------------------------------------
+url: /usuario/rol?rol=
+El proceso tomó: 0.051383 segundos.
+Memoria usada: 0.51 MB
+
+------------------------------------
+url: /usuario/list
+El proceso tomó: 0.048229 segundos.
+Memoria usada: 0.44 MB
+
+------------------------------------
+url: /rs/
+El proceso tomó: 0.023979 segundos.
+Memoria usada: 0.27 MB
+
+------------------------------------
+url: /rendimiento/
+El proceso tomó: 0.031759 segundos.
+Memoria usada: 0.27 MB
+
+------------------------------------
+url: /testing/rutas
+El proceso tomó: 0.028464 segundos.
+Memoria usada: 0.29 MB
+
+------------------------------------
+url: /bdSQLWeb/tablas
+El proceso tomó: 0.032902 segundos.
+Memoria usada: 0.28 MB
+
+------------------------------------
+url: /pages
+El proceso tomó: 0.025883 segundos.
+Memoria usada: 0.27 MB
+
+------------------------------------
+url: /Terminal/interfaz
+El proceso tomó: 0.026732 segundos.
+Memoria usada: 0.31 MB
+
+------------------------------------
+url: /index.php
+El proceso tomó: 0.05995 segundos.
+Memoria usada: 0.42 MB
+
+------------------------------------
+url: /LoadComponets/js
+El proceso tomó: 0.036499 segundos.
+Memoria usada: 0.31 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.038646 segundos.
+Memoria usada: 0.37 MB
+
+------------------------------------
+url: /repuestas/js
+El proceso tomó: 0.036326 segundos.
+Memoria usada: 0.32 MB
+
+------------------------------------
+url: /iniciar/sesion
+El proceso tomó: 1.382744 segundos.
+Memoria usada: 0.5 MB
+
+------------------------------------
+url: /inicio
+El proceso tomó: 0.033284 segundos.
+Memoria usada: 0.43 MB
+
+------------------------------------
+url: /estilos/css
+El proceso tomó: 0.032658 segundos.
+Memoria usada: 0.32 MB
+
+------------------------------------
+url: /LoadComponets/js
+El proceso tomó: 0.03535 segundos.
+Memoria usada: 0.32 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.035596 segundos.
+Memoria usada: 0.37 MB
+
+------------------------------------
+url: /Administrar
+El proceso tomó: 0.03379 segundos.
+Memoria usada: 0.46 MB
+
+------------------------------------
+url: /dep/css
+El proceso tomó: 0.034212 segundos.
+Memoria usada: 0.32 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.035662 segundos.
+Memoria usada: 0.37 MB
+
+------------------------------------
+url: /dep/js
+El proceso tomó: 0.03633 segundos.
+Memoria usada: 0.32 MB
+
+------------------------------------
+url: /usuario/rol?rol=
+El proceso tomó: 0.065615 segundos.
+Memoria usada: 0.52 MB
+
+------------------------------------
+url: /usuario/list
+El proceso tomó: 0.062707 segundos.
+Memoria usada: 0.45 MB
+
+------------------------------------
+url: /rs/
+El proceso tomó: 0.032007 segundos.
+Memoria usada: 0.28 MB
+
+------------------------------------
+url: /rendimiento/
+El proceso tomó: 0.040111 segundos.
+Memoria usada: 0.28 MB
+
+------------------------------------
+url: /testing/rutas
+El proceso tomó: 0.036838 segundos.
+Memoria usada: 0.3 MB
+
+------------------------------------
+url: /bdSQLWeb/tablas
+El proceso tomó: 0.041562 segundos.
+Memoria usada: 0.29 MB
+
+------------------------------------
+url: /pages
+El proceso tomó: 0.031291 segundos.
+Memoria usada: 0.28 MB
+
+------------------------------------
+url: /Terminal/interfaz
+El proceso tomó: 0.031403 segundos.
+Memoria usada: 0.32 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.03527 segundos.
+Memoria usada: 0.37 MB
+
+------------------------------------
+url: /Administrar
+El proceso tomó: 0.052309 segundos.
+Memoria usada: 0.46 MB
+
+------------------------------------
+url: /dep/css
+El proceso tomó: 0.056977 segundos.
+Memoria usada: 0.32 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.043001 segundos.
+Memoria usada: 0.37 MB
+
+------------------------------------
+url: /dep/js
+El proceso tomó: 0.05034 segundos.
+Memoria usada: 0.32 MB
+
+------------------------------------
+url: /usuario/rol?rol=
+El proceso tomó: 0.159436 segundos.
+Memoria usada: 0.52 MB
+
+------------------------------------
+url: /usuario/list
+El proceso tomó: 0.063034 segundos.
+Memoria usada: 0.45 MB
+
+------------------------------------
+url: /rs/
+El proceso tomó: 0.03338 segundos.
+Memoria usada: 0.28 MB
+
+------------------------------------
+url: /rendimiento/
+El proceso tomó: 0.041988 segundos.
+Memoria usada: 0.28 MB
+
+------------------------------------
+url: /testing/rutas
+El proceso tomó: 0.03176 segundos.
+Memoria usada: 0.3 MB
+
+------------------------------------
+url: /bdSQLWeb/tablas
+El proceso tomó: 0.036218 segundos.
+Memoria usada: 0.29 MB
+
+------------------------------------
+url: /pages
+El proceso tomó: 0.027083 segundos.
+Memoria usada: 0.28 MB
+
+------------------------------------
+url: /Terminal/interfaz
+El proceso tomó: 0.03301 segundos.
+Memoria usada: 0.32 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.035124 segundos.
+Memoria usada: 0.37 MB
+
+------------------------------------
+url: /index.php
+El proceso tomó: 0.03676 segundos.
+Memoria usada: 0.43 MB
+
+------------------------------------
+url: /LoadComponets/js
+El proceso tomó: 0.040816 segundos.
+Memoria usada: 0.32 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.049885 segundos.
+Memoria usada: 0.38 MB
+
+------------------------------------
+url: /repuestas/js
+El proceso tomó: 0.040672 segundos.
+Memoria usada: 0.32 MB
+
+------------------------------------
+url: /Administrar
+El proceso tomó: 0.043389 segundos.
+Memoria usada: 0.46 MB
+
+------------------------------------
+url: /dep/css
+El proceso tomó: 0.047918 segundos.
+Memoria usada: 0.33 MB
+
+------------------------------------
+url: /dep/js
+El proceso tomó: 0.057116 segundos.
+Memoria usada: 0.32 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.05129 segundos.
+Memoria usada: 0.38 MB
+
+------------------------------------
+url: /pheditor
+El proceso tomó: 0.107309 segundos.
+Memoria usada: 0.38 MB
+
+------------------------------------
+url: /usuario/rol?rol=
+El proceso tomó: 0.061066 segundos.
+Memoria usada: 0.52 MB
+
+------------------------------------
+url: /usuario/list
+El proceso tomó: 0.06197 segundos.
+Memoria usada: 0.46 MB
+
+------------------------------------
+url: /rs/
+El proceso tomó: 0.034882 segundos.
+Memoria usada: 0.29 MB
+
+------------------------------------
+url: /rendimiento/
+El proceso tomó: 0.041513 segundos.
+Memoria usada: 0.29 MB
+
+------------------------------------
+url: /testing/rutas
+El proceso tomó: 0.035647 segundos.
+Memoria usada: 0.31 MB
+
+------------------------------------
+url: /bdSQLWeb/tablas
+El proceso tomó: 0.042507 segundos.
+Memoria usada: 0.3 MB
+
+------------------------------------
+url: /pages
+El proceso tomó: 0.034306 segundos.
+Memoria usada: 0.29 MB
+
+------------------------------------
+url: /Terminal/interfaz
+El proceso tomó: 0.037517 segundos.
+Memoria usada: 0.32 MB
+
+------------------------------------
+url: /index.php?path=
+El proceso tomó: 0.0348 segundos.
+Memoria usada: 0.43 MB
+
+------------------------------------
+url: /Administrar
+El proceso tomó: 0.048442 segundos.
+Memoria usada: 0.46 MB
+
+------------------------------------
+url: /dep/css
+El proceso tomó: 0.071004 segundos.
+Memoria usada: 0.33 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.071454 segundos.
+Memoria usada: 0.38 MB
+
+------------------------------------
+url: /dep/js
+El proceso tomó: 0.042389 segundos.
+Memoria usada: 0.32 MB
+
+------------------------------------
+url: /pheditor
+El proceso tomó: 0.050788 segundos.
+Memoria usada: 0.38 MB
+
+------------------------------------
+url: /usuario/rol?rol=
+El proceso tomó: 0.066151 segundos.
+Memoria usada: 0.52 MB
+
+------------------------------------
+url: /usuario/list
+El proceso tomó: 0.057736 segundos.
+Memoria usada: 0.46 MB
+
+------------------------------------
+url: /rs/
+El proceso tomó: 0.028405 segundos.
+Memoria usada: 0.29 MB
+
+------------------------------------
+url: /rendimiento/
+El proceso tomó: 0.036956 segundos.
+Memoria usada: 0.29 MB
+
+------------------------------------
+url: /testing/rutas
+El proceso tomó: 0.036409 segundos.
+Memoria usada: 0.31 MB
+
+------------------------------------
+url: /bdSQLWeb/tablas
+El proceso tomó: 0.037847 segundos.
+Memoria usada: 0.3 MB
+
+------------------------------------
+url: /pages
+El proceso tomó: 0.030651 segundos.
+Memoria usada: 0.29 MB
+
+------------------------------------
+url: /Terminal/interfaz
+El proceso tomó: 0.032748 segundos.
+Memoria usada: 0.32 MB
+
+------------------------------------
+url: /index.php?path=
+El proceso tomó: 0.039807 segundos.
+Memoria usada: 0.43 MB
+
+------------------------------------
+url: /index.php
+El proceso tomó: 0.067297 segundos.
+Memoria usada: 0.44 MB
+
+------------------------------------
+url: /LoadComponets/js
+El proceso tomó: 0.037753 segundos.
+Memoria usada: 0.32 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.038388 segundos.
+Memoria usada: 0.38 MB
+
+------------------------------------
+url: /repuestas/js
+El proceso tomó: 0.038123 segundos.
+Memoria usada: 0.32 MB
+
+------------------------------------
+url: /iniciar/sesion
+El proceso tomó: 1.376235 segundos.
+Memoria usada: 0.5 MB
+
+------------------------------------
+url: /inicio
+El proceso tomó: 0.034342 segundos.
+Memoria usada: 0.44 MB
+
+------------------------------------
+url: /estilos/css
+El proceso tomó: 0.02861 segundos.
+Memoria usada: 0.33 MB
+
+------------------------------------
+url: /LoadComponets/js
+El proceso tomó: 0.028349 segundos.
+Memoria usada: 0.33 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.029266 segundos.
+Memoria usada: 0.38 MB
+
+------------------------------------
+url: /Administrar
+El proceso tomó: 0.03299 segundos.
+Memoria usada: 0.47 MB
+
+------------------------------------
+url: /dep/css
+El proceso tomó: 0.02733 segundos.
+Memoria usada: 0.33 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.030482 segundos.
+Memoria usada: 0.38 MB
+
+------------------------------------
+url: /dep/js
+El proceso tomó: 0.028314 segundos.
+Memoria usada: 0.33 MB
+
+------------------------------------
+url: /usuario/rol?rol=
+El proceso tomó: 0.05234 segundos.
+Memoria usada: 0.53 MB
+
+------------------------------------
+url: /usuario/list
+El proceso tomó: 0.05734 segundos.
+Memoria usada: 0.46 MB
+
+------------------------------------
+url: /rs/
+El proceso tomó: 0.031505 segundos.
+Memoria usada: 0.29 MB
+
+------------------------------------
+url: /rendimiento/
+El proceso tomó: 0.041716 segundos.
+Memoria usada: 0.29 MB
+
+------------------------------------
+url: /testing/rutas
+El proceso tomó: 0.034743 segundos.
+Memoria usada: 0.31 MB
+
+------------------------------------
+url: /bdSQLWeb/tablas
+El proceso tomó: 0.038772 segundos.
+Memoria usada: 0.3 MB
+
+------------------------------------
+url: /pages
+El proceso tomó: 0.027215 segundos.
+Memoria usada: 0.29 MB
+
+------------------------------------
+url: /Terminal/interfaz
+El proceso tomó: 0.030352 segundos.
+Memoria usada: 0.33 MB
+
+------------------------------------
+url: /Administrar
+El proceso tomó: 0.057177 segundos.
+Memoria usada: 0.47 MB
+
+------------------------------------
+url: /dep/css
+El proceso tomó: 0.097733 segundos.
+Memoria usada: 0.33 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.053984 segundos.
+Memoria usada: 0.38 MB
+
+------------------------------------
+url: /dep/js
+El proceso tomó: 0.040026 segundos.
+Memoria usada: 0.33 MB
+
+------------------------------------
+url: /usuario/rol?rol=
+El proceso tomó: 0.111074 segundos.
+Memoria usada: 0.53 MB
+
+------------------------------------
+url: /usuario/list
+El proceso tomó: 0.085069 segundos.
+Memoria usada: 0.46 MB
+
+------------------------------------
+url: /rs/
+El proceso tomó: 0.037104 segundos.
+Memoria usada: 0.29 MB
+
+------------------------------------
+url: /rendimiento/
+El proceso tomó: 0.04304 segundos.
+Memoria usada: 0.29 MB
+
+------------------------------------
+url: /testing/rutas
+El proceso tomó: 0.035961 segundos.
+Memoria usada: 0.31 MB
+
+------------------------------------
+url: /bdSQLWeb/tablas
+El proceso tomó: 0.03957 segundos.
+Memoria usada: 0.3 MB
+
+------------------------------------
+url: /pages
+El proceso tomó: 0.029989 segundos.
+Memoria usada: 0.29 MB
+
+------------------------------------
+url: /Terminal/interfaz
+El proceso tomó: 0.031477 segundos.
+Memoria usada: 0.33 MB
+
+------------------------------------
+url: /Administrar
+El proceso tomó: 0.053567 segundos.
+Memoria usada: 0.47 MB
+
+------------------------------------
+url: /dep/css
+El proceso tomó: 0.068452 segundos.
+Memoria usada: 0.33 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.056853 segundos.
+Memoria usada: 0.38 MB
+
+------------------------------------
+url: /dep/js
+El proceso tomó: 0.051231 segundos.
+Memoria usada: 0.33 MB
+
+------------------------------------
+url: /pheditor
+El proceso tomó: 0.079534 segundos.
+Memoria usada: 0.38 MB
+
+------------------------------------
+url: /usuario/rol?rol=
+El proceso tomó: 0.157398 segundos.
+Memoria usada: 0.53 MB
+
+------------------------------------
+url: /usuario/list
+El proceso tomó: 0.094408 segundos.
+Memoria usada: 0.46 MB
+
+------------------------------------
+url: /rs/
+El proceso tomó: 0.030784 segundos.
+Memoria usada: 0.29 MB
+
+------------------------------------
+url: /rendimiento/
+El proceso tomó: 0.04319 segundos.
+Memoria usada: 0.3 MB
+
+------------------------------------
+url: /testing/rutas
+El proceso tomó: 0.038287 segundos.
+Memoria usada: 0.32 MB
+
+------------------------------------
+url: /bdSQLWeb/tablas
+El proceso tomó: 0.053187 segundos.
+Memoria usada: 0.31 MB
+
+------------------------------------
+url: /pages
+El proceso tomó: 0.033433 segundos.
+Memoria usada: 0.3 MB
+
+------------------------------------
+url: /Terminal/interfaz
+El proceso tomó: 0.036516 segundos.
+Memoria usada: 0.33 MB
+
+------------------------------------
+url: /index.php?path=
+El proceso tomó: 0.047349 segundos.
+Memoria usada: 0.44 MB
+
+------------------------------------
+url: /Administrar
+El proceso tomó: 0.068044 segundos.
+Memoria usada: 0.47 MB
+
+------------------------------------
+url: /dep/css
+El proceso tomó: 0.039842 segundos.
+Memoria usada: 0.34 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.041773 segundos.
+Memoria usada: 0.39 MB
+
+------------------------------------
+url: /dep/js
+El proceso tomó: 0.050374 segundos.
+Memoria usada: 0.33 MB
+
+------------------------------------
+url: /pheditor
+El proceso tomó: 0.056683 segundos.
+Memoria usada: 0.39 MB
+
+------------------------------------
+url: /usuario/rol?rol=
+El proceso tomó: 0.071061 segundos.
+Memoria usada: 0.53 MB
+
+------------------------------------
+url: /usuario/list
+El proceso tomó: 0.067157 segundos.
+Memoria usada: 0.47 MB
+
+------------------------------------
+url: /rs/
+El proceso tomó: 0.034753 segundos.
+Memoria usada: 0.3 MB
+
+------------------------------------
+url: /rendimiento/
+El proceso tomó: 0.049725 segundos.
+Memoria usada: 0.3 MB
+
+------------------------------------
+url: /testing/rutas
+El proceso tomó: 0.034323 segundos.
+Memoria usada: 0.32 MB
+
+------------------------------------
+url: /bdSQLWeb/tablas
+El proceso tomó: 0.04144 segundos.
+Memoria usada: 0.31 MB
+
+------------------------------------
+url: /pages
+El proceso tomó: 0.02984 segundos.
+Memoria usada: 0.3 MB
+
+------------------------------------
+url: /Terminal/interfaz
+El proceso tomó: 0.034852 segundos.
+Memoria usada: 0.33 MB
+
+------------------------------------
+url: /index.php?path=
+El proceso tomó: 0.045475 segundos.
+Memoria usada: 0.44 MB
+
+------------------------------------
+url: /index.php?logout=d0350033c2d914a544f89833b8ca8491d5a7c42ef9ea42cd96c7bf61dbce20a8
+El proceso tomó: 0.044986 segundos.
+Memoria usada: 0.44 MB
+
+------------------------------------
+url: /LoadComponets/js
+El proceso tomó: 0.047964 segundos.
+Memoria usada: 0.33 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.04337 segundos.
+Memoria usada: 0.39 MB
+
+------------------------------------
+url: /repuestas/js
+El proceso tomó: 0.043696 segundos.
+Memoria usada: 0.33 MB
+
+------------------------------------
+url: /Administrar
+El proceso tomó: 0.040779 segundos.
+Memoria usada: 0.47 MB
+
+------------------------------------
+url: /dep/css
+El proceso tomó: 0.054093 segundos.
+Memoria usada: 0.34 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.056374 segundos.
+Memoria usada: 0.39 MB
+
+------------------------------------
+url: /dep/js
+El proceso tomó: 0.047773 segundos.
+Memoria usada: 0.34 MB
+
+------------------------------------
+url: /pheditor
+El proceso tomó: 0.130209 segundos.
+Memoria usada: 0.39 MB
+
+------------------------------------
+url: /usuario/rol?rol=
+El proceso tomó: 0.123606 segundos.
+Memoria usada: 0.6 MB
+
+------------------------------------
+url: /usuario/list
+El proceso tomó: 0.089023 segundos.
+Memoria usada: 0.47 MB
+
+------------------------------------
+url: /rs/
+El proceso tomó: 0.036006 segundos.
+Memoria usada: 0.3 MB
+
+------------------------------------
+url: /rendimiento/
+El proceso tomó: 0.046851 segundos.
+Memoria usada: 0.3 MB
+
+------------------------------------
+url: /testing/rutas
+El proceso tomó: 0.039112 segundos.
+Memoria usada: 0.32 MB
+
+------------------------------------
+url: /bdSQLWeb/tablas
+El proceso tomó: 0.05237 segundos.
+Memoria usada: 0.31 MB
+
+------------------------------------
+url: /pages
+El proceso tomó: 0.031022 segundos.
+Memoria usada: 0.3 MB
+
+------------------------------------
+url: /Terminal/interfaz
+El proceso tomó: 0.034088 segundos.
+Memoria usada: 0.34 MB
+
+------------------------------------
+url: /index.php?path=
+El proceso tomó: 0.042638 segundos.
+Memoria usada: 0.45 MB
+
+------------------------------------
+url: /index.php?logout=0cab57592dfc32704e2c9bc854c92dd3e9996b79ce4a40ce87b7d23eea9e8ea2
+El proceso tomó: 0.058115 segundos.
+Memoria usada: 0.45 MB
+
+------------------------------------
+url: /LoadComponets/js
+El proceso tomó: 0.048364 segundos.
+Memoria usada: 0.34 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.051157 segundos.
+Memoria usada: 0.39 MB
+
+------------------------------------
+url: /repuestas/js
+El proceso tomó: 0.051649 segundos.
+Memoria usada: 0.34 MB
+
+------------------------------------
+url: /Administrar
+El proceso tomó: 0.046143 segundos.
+Memoria usada: 0.48 MB
+
+------------------------------------
+url: /dep/css
+El proceso tomó: 0.048028 segundos.
+Memoria usada: 0.34 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.06043 segundos.
+Memoria usada: 0.39 MB
+
+------------------------------------
+url: /dep/js
+El proceso tomó: 0.0488 segundos.
+Memoria usada: 0.34 MB
+
+------------------------------------
+url: /pheditor
+El proceso tomó: 0.069369 segundos.
+Memoria usada: 0.39 MB
+
+------------------------------------
+url: /usuario/rol?rol=
+El proceso tomó: 0.077495 segundos.
+Memoria usada: 0.6 MB
+
+------------------------------------
+url: /usuario/list
+El proceso tomó: 0.073397 segundos.
+Memoria usada: 0.47 MB
+
+------------------------------------
+url: /rs/
+El proceso tomó: 0.03156 segundos.
+Memoria usada: 0.3 MB
+
+------------------------------------
+url: /rendimiento/
+El proceso tomó: 0.037875 segundos.
+Memoria usada: 0.3 MB
+
+------------------------------------
+url: /testing/rutas
+El proceso tomó: 0.035144 segundos.
+Memoria usada: 0.32 MB
+
+------------------------------------
+url: /bdSQLWeb/tablas
+El proceso tomó: 0.041091 segundos.
+Memoria usada: 0.31 MB
+
+------------------------------------
+url: /pages
+El proceso tomó: 0.031473 segundos.
+Memoria usada: 0.3 MB
+
+------------------------------------
+url: /Terminal/interfaz
+El proceso tomó: 0.030406 segundos.
+Memoria usada: 0.34 MB
+
+------------------------------------
+url: /index.php?path=
+El proceso tomó: 0.041269 segundos.
+Memoria usada: 0.45 MB
+
+------------------------------------
+url: /index.php?logout=b45c1eec2be44c32d56630fe0b7f7a8d382cf781a3e9319e6b5059d51dc89ebc
+El proceso tomó: 0.03385 segundos.
+Memoria usada: 0.45 MB
+
+------------------------------------
+url: /LoadComponets/js
+El proceso tomó: 0.029886 segundos.
+Memoria usada: 0.34 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.029553 segundos.
+Memoria usada: 0.39 MB
+
+------------------------------------
+url: /repuestas/js
+El proceso tomó: 0.028759 segundos.
+Memoria usada: 0.34 MB
+
+------------------------------------
+url: /Administrar
+El proceso tomó: 0.049863 segundos.
+Memoria usada: 0.48 MB
+
+------------------------------------
+url: /dep/css
+El proceso tomó: 0.051197 segundos.
+Memoria usada: 0.34 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.068839 segundos.
+Memoria usada: 0.39 MB
+
+------------------------------------
+url: /dep/js
+El proceso tomó: 0.043982 segundos.
+Memoria usada: 0.34 MB
+
+------------------------------------
+url: /pheditor
+El proceso tomó: 0.071915 segundos.
+Memoria usada: 0.39 MB
+
+------------------------------------
+url: /usuario/rol?rol=
+El proceso tomó: 0.071258 segundos.
+Memoria usada: 0.6 MB
+
+------------------------------------
+url: /usuario/list
+El proceso tomó: 0.070413 segundos.
+Memoria usada: 0.47 MB
+
+------------------------------------
+url: /rs/
+El proceso tomó: 0.037246 segundos.
+Memoria usada: 0.3 MB
+
+------------------------------------
+url: /rendimiento/
+El proceso tomó: 0.049896 segundos.
+Memoria usada: 0.3 MB
+
+------------------------------------
+url: /testing/rutas
+El proceso tomó: 0.037803 segundos.
+Memoria usada: 0.32 MB
+
+------------------------------------
+url: /bdSQLWeb/tablas
+El proceso tomó: 0.040229 segundos.
+Memoria usada: 0.32 MB
+
+------------------------------------
+url: /pages
+El proceso tomó: 0.027397 segundos.
+Memoria usada: 0.31 MB
+
+------------------------------------
+url: /Terminal/interfaz
+El proceso tomó: 0.028107 segundos.
+Memoria usada: 0.34 MB
+
+------------------------------------
+url: /index.php?path=
+El proceso tomó: 0.037827 segundos.
+Memoria usada: 0.45 MB
+
+------------------------------------
+url: /index.php
+El proceso tomó: 0.027656 segundos.
+Memoria usada: 0.33 MB
+
+------------------------------------
+url: /LoadComponets/js
+El proceso tomó: 0.028849 segundos.
+Memoria usada: 0.25 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.034584 segundos.
+Memoria usada: 0.31 MB
+
+------------------------------------
+url: /repuestas/js
+El proceso tomó: 0.030447 segundos.
+Memoria usada: 0.25 MB
+
+------------------------------------
+url: /iniciar/sesion
+El proceso tomó: 1.40096 segundos.
+Memoria usada: 0.39 MB
+
+------------------------------------
+url: /inicio
+El proceso tomó: 0.031484 segundos.
+Memoria usada: 0.45 MB
+
+------------------------------------
+url: /estilos/css
+El proceso tomó: 0.028042 segundos.
+Memoria usada: 0.34 MB
+
+------------------------------------
+url: /LoadComponets/js
+El proceso tomó: 0.029484 segundos.
+Memoria usada: 0.34 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.028444 segundos.
+Memoria usada: 0.39 MB
+
+------------------------------------
+url: /Administrar
+El proceso tomó: 0.032103 segundos.
+Memoria usada: 0.48 MB
+
+------------------------------------
+url: /dep/css
+El proceso tomó: 0.027314 segundos.
+Memoria usada: 0.35 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.029598 segundos.
+Memoria usada: 0.39 MB
+
+------------------------------------
+url: /dep/js
+El proceso tomó: 0.028272 segundos.
+Memoria usada: 0.34 MB
+
+------------------------------------
+url: /usuario/rol?rol=
+El proceso tomó: 0.064001 segundos.
+Memoria usada: 0.6 MB
+
+------------------------------------
+url: /usuario/list
+El proceso tomó: 0.062918 segundos.
+Memoria usada: 0.48 MB
+
+------------------------------------
+url: /rs/
+El proceso tomó: 0.033116 segundos.
+Memoria usada: 0.3 MB
+
+------------------------------------
+url: /rendimiento/
+El proceso tomó: 0.044024 segundos.
+Memoria usada: 0.3 MB
+
+------------------------------------
+url: /testing/rutas
+El proceso tomó: 0.036821 segundos.
+Memoria usada: 0.33 MB
+
+------------------------------------
+url: /bdSQLWeb/tablas
+El proceso tomó: 0.041686 segundos.
+Memoria usada: 0.32 MB
+
+------------------------------------
+url: /pages
+El proceso tomó: 0.029624 segundos.
+Memoria usada: 0.3 MB
+
+------------------------------------
+url: /Terminal/interfaz
+El proceso tomó: 0.032015 segundos.
+Memoria usada: 0.34 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.032739 segundos.
+Memoria usada: 0.39 MB
+
+------------------------------------
+url: /index.php
+El proceso tomó: 0.045566 segundos.
+Memoria usada: 0.45 MB
+
+------------------------------------
+url: /LoadComponets/js
+El proceso tomó: 0.059726 segundos.
+Memoria usada: 0.34 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.040122 segundos.
+Memoria usada: 0.39 MB
+
+------------------------------------
+url: /repuestas/js
+El proceso tomó: 0.049337 segundos.
+Memoria usada: 0.34 MB
+
+------------------------------------
+url: /Administrar
+El proceso tomó: 0.050035 segundos.
+Memoria usada: 0.48 MB
+
+------------------------------------
+url: /dep/css
+El proceso tomó: 0.060088 segundos.
+Memoria usada: 0.35 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.053846 segundos.
+Memoria usada: 0.39 MB
+
+------------------------------------
+url: /dep/js
+El proceso tomó: 0.037896 segundos.
+Memoria usada: 0.34 MB
+
+------------------------------------
+url: /pheditor
+El proceso tomó: 0.090727 segundos.
+Memoria usada: 0.4 MB
+
+------------------------------------
+url: /usuario/rol?rol=
+El proceso tomó: 0.082491 segundos.
+Memoria usada: 0.61 MB
+
+------------------------------------
+url: /usuario/list
+El proceso tomó: 0.06567 segundos.
+Memoria usada: 0.48 MB
+
+------------------------------------
+url: /rs/
+El proceso tomó: 0.035731 segundos.
+Memoria usada: 0.31 MB
+
+------------------------------------
+url: /rendimiento/
+El proceso tomó: 0.048084 segundos.
+Memoria usada: 0.31 MB
+
+------------------------------------
+url: /testing/rutas
+El proceso tomó: 0.032442 segundos.
+Memoria usada: 0.33 MB
+
+------------------------------------
+url: /bdSQLWeb/tablas
+El proceso tomó: 0.037654 segundos.
+Memoria usada: 0.32 MB
+
+------------------------------------
+url: /pages
+El proceso tomó: 0.030971 segundos.
+Memoria usada: 0.31 MB
+
+------------------------------------
+url: /Terminal/interfaz
+El proceso tomó: 0.035078 segundos.
+Memoria usada: 0.34 MB
+
+------------------------------------
+url: /index.php?path=
+El proceso tomó: 0.037043 segundos.
+Memoria usada: 0.46 MB
+
+------------------------------------
+url: /index.php
+El proceso tomó: 0.025695 segundos.
+Memoria usada: 0.33 MB
+
+------------------------------------
+url: /LoadComponets/js
+El proceso tomó: 0.032816 segundos.
+Memoria usada: 0.26 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.038274 segundos.
+Memoria usada: 0.31 MB
+
+------------------------------------
+url: /repuestas/js
+El proceso tomó: 0.02927 segundos.
+Memoria usada: 0.26 MB
+
+------------------------------------
+url: 
+El proceso tomó: 10.985391 segundos.
+Memoria usada: 0.16 MB
+
+------------------------------------
+url: 
+El proceso tomó: 9.017994 segundos.
+Memoria usada: 0.16 MB
+
+------------------------------------
+url: 
+El proceso tomó: 0.988352 segundos.
+Memoria usada: 0.16 MB
+

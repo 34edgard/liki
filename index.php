@@ -23,6 +23,10 @@ Ruta::modulo('liki/toolsDep',MODO_DEV,[
     
  ]);
 Ruta::modulo('liki/builders');
+Ruta::modulo('liki/pheditor',MODO_DEV,[
+    [AuthMiddleware::class,'login'],
+    [AuthMiddleware::class,'isAdmin']
+]);
 Ruta::modulo('liki/admin',MODO_DEV,[
    [AuthMiddleware::class,'login'],
     [AuthMiddleware::class,'isAdmin']
