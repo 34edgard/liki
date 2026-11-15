@@ -5,16 +5,6 @@ namespace Liki\Coroutines;
 use Generator;
 use Throwable;
 
-/**
- * Clase Scheduler - Planificador de tareas cooperativas.
- *
- * Protocolo de yield (lo que la corrutina puede ceder al scheduler):
- *   yield;                          -> ceder control (re-schedule inmediato)
- *   yield ['sleep' => $segundos];   -> dormir N segundos
- *   yield ['promise' => $promise];  -> esperar a que la Promise termine
- *
- * Cualquier otro valor cede control y se descarta (compatible con el comportamiento previo).
- */
 class Scheduler
 {
     /** @var array<int, array{coroutine: Generator, data: mixed, started: bool, paused: bool, exception: ?Throwable, wakeAt: ?float, waitPromise: mixed}> */
@@ -28,6 +18,9 @@ class Scheduler
 
     private int $taskIdCounter = 0;
 
+    /** Intervalo máximo a dormir cuando hay promises pendientes sin timers (segundos). */
+    private float $idleSpinInterval = 0.001; // 1ms
+
     // ---------------------------------------------------------------------
     // Gestión de tareas
     // ---------------------------------------------------------------------
@@ -35,8 +28,7 @@ class Scheduler
     public function addTask(Generator $coroutine, $data = null): int
     {
         $taskId = ++$this->taskIdCounter;
-    
-        // Detectar si el generador ya fue iniciado SIN ejecutarlo
+
         $started = false;
         try {
             new \ReflectionGenerator($coroutine);
@@ -44,17 +36,17 @@ class Scheduler
         } catch (\ReflectionException $e) {
             $started = false;
         }
-    
+
         $this->tasks[$taskId] = [
-            'coroutine'    => $coroutine,
-            'data'         => $data,
-            'started'      => $started,
-            'paused'       => false,
-            'exception'    => null,
-            'wakeAt'       => null,
-            'waitPromise'  => null,
+            'coroutine'   => $coroutine,
+            'data'        => $data,
+            'started'     => $started,
+            'paused'      => false,
+            'exception'   => null,
+            'wakeAt'      => null,
+            'waitPromise' => null,
         ];
-    
+
         return $taskId;
     }
 
@@ -91,29 +83,66 @@ class Scheduler
 
     /**
      * Ejecuta hasta que no queden tareas pendientes.
-     * Para automáticamente si todas las tareas están dormidas (evita busy-wait).
+     * - Duerme hasta el próximo timer si todas están dormidas.
+     * - Si solo quedan promises pendientes, cede en intervalos cortos
+     *   (permitiendo que código externo / callbacks las resuelvan).
+     * - Si todas están pausadas, termina.
+     *
+     * @param float $maxIdleSeconds Tiempo máximo total sin progreso antes de abortar.
+     *                              0 = sin límite (comportamiento antiguo, puede colgarse).
      */
-    public function run(): void
+    public function run(float $maxIdleSeconds = 0.0): void
     {
+        $idleSince = null;
+
         while (!empty($this->tasks)) {
             $progress = $this->tick();
 
-            // Si no hubo progreso y hay timers pendientes, dormir hasta el próximo
-            if (!$progress && $this->hasOnlySleepingTasks()) {
-                $this->sleepUntilNextWake();
+            if ($progress) {
+                $idleSince = null;
                 continue;
             }
 
-            // Si no hubo progreso y NO hay timers => todas pausadas/esperando promesa
-            if (!$progress) {
+            // Sin progreso en este tick: decidir qué hacer
+            $state = $this->classifyIdleState();
+
+            if ($state === 'paused') {
+                // Todo pausado -> no hay nada que hacer
                 break;
+            }
+
+            if ($state === 'sleeping') {
+                $this->sleepUntilNextWake();
+                if ($maxIdleSeconds > 0.0) {
+                    if ($idleSince === null) {
+                        $idleSince = microtime(true);
+                    } elseif (microtime(true) - $idleSince > $maxIdleSeconds) {
+                        throw new \RuntimeException(
+                            'Scheduler::run exceeded max idle time without progress'
+                        );
+                    }
+                }
+                continue;
+            }
+
+            // 'promises' -> ceder un poco para no busy-wait y permitir resolución externa
+            usleep((int) ($this->idleSpinInterval * 1_000_000));
+
+            if ($maxIdleSeconds > 0.0) {
+                if ($idleSince === null) {
+                    $idleSince = microtime(true);
+                } elseif (microtime(true) - $idleSince > $maxIdleSeconds) {
+                    throw new \RuntimeException(
+                        'Scheduler::run exceeded max idle time without progress'
+                    );
+                }
             }
         }
     }
 
     /**
      * Ejecuta un solo paso del scheduler.
-     * Devuelve true si al menos una tarea avanzó (o terminó).
+     * Devuelve true si al menos una tarea avanzó (o terminó/falló).
      */
     public function tick(): bool
     {
@@ -124,71 +153,63 @@ class Scheduler
         $now = microtime(true);
         $progressed = false;
 
-        // Tomamos una "foto" de los IDs para no iterar sobre mutaciones
         foreach (array_keys($this->tasks) as $taskId) {
             if (!isset($this->tasks[$taskId])) {
-                continue; // fue removida durante la iteración
+                continue;
             }
 
             $task = $this->tasks[$taskId];
 
-            // Saltar tareas pausadas
             if ($task['paused']) {
                 continue;
             }
 
-            // Saltar tareas dormidas
             if ($task['wakeAt'] !== null && $task['wakeAt'] > $now) {
                 continue;
             }
 
-            // Saltar tareas esperando Promise
             if ($task['waitPromise'] !== null) {
                 /** @var Promise $p */
                 $p = $task['waitPromise'];
                 if ($p->isPending()) {
                     continue;
                 }
-                // Resuelta: limpiar y dejar que avance
                 $this->tasks[$taskId]['waitPromise'] = null;
             }
 
-            // Ejecutar un paso
+            // Limpiar wakeAt si ya venció (lo vamos a procesar)
+            $this->tasks[$taskId]['wakeAt'] = null;
+
             try {
                 $coroutine = $task['coroutine'];
-            
+
                 if (!$task['started']) {
-                    // PRIMER tick: iniciar y procesar lo que ceda (sin hacer next())
                     $coroutine->rewind();
                     $this->tasks[$taskId]['started'] = true;
                     $progressed = true;
-            
+
                     if (!$coroutine->valid()) {
-                        // Terminó sin yields
                         $this->completedTasks[$taskId] = $coroutine->getReturn();
                         unset($this->tasks[$taskId]);
                         continue;
                     }
-            
-                    // Procesar el primer yield y salir de este tick
+
                     $this->applyYield($taskId, $coroutine->current());
                     continue;
                 }
-            
-                // Ticks sucesivos: avanzar un paso
+
                 if ($coroutine->valid()) {
                     $coroutine->next();
                     $progressed = true;
                 }
-            
+
                 if (!$coroutine->valid()) {
                     $this->completedTasks[$taskId] = $coroutine->getReturn();
                     unset($this->tasks[$taskId]);
                     continue;
                 }
-            
+
                 $this->applyYield($taskId, $coroutine->current());
-            
             } catch (Throwable $e) {
                 $this->taskExceptions[$taskId] = $e;
                 $this->completedTasks[$taskId] = null;
@@ -202,7 +223,6 @@ class Scheduler
 
     /**
      * Ejecuta hasta que se complete una tarea concreta o se agote el tiempo.
-     * Devuelve el resultado de la tarea o lanza si falló.
      */
     public function runUntil(int $taskId, float $timeout = 5.0)
     {
@@ -216,11 +236,15 @@ class Scheduler
             $progress = $this->tick();
 
             if (!$progress) {
-                if ($this->hasOnlySleepingTasks()) {
+                $state = $this->classifyIdleState();
+                if ($state === 'paused') {
+                    break;
+                }
+                if ($state === 'sleeping') {
                     $this->sleepUntilNextWake();
                 } else {
-                    // Todo pausado o esperando promesas que nadie resolverá
-                    break;
+                    // 'promises': ceder breve para permitir resolución externa
+                    usleep((int) ($this->idleSpinInterval * 1_000_000));
                 }
             }
         }
@@ -280,13 +304,11 @@ class Scheduler
     // Helpers privados
     // ---------------------------------------------------------------------
 
-    /**
-     * Interpreta lo que la corrutina cedió y configura el estado de la tarea.
-     */
     private function applyYield(int $taskId, $yielded): void
     {
-        // Reset por defecto
+        // Reset explícito de ambos estados
         $this->tasks[$taskId]['wakeAt'] = null;
+        $this->tasks[$taskId]['waitPromise'] = null;
 
         if (is_array($yielded)) {
             if (isset($yielded['sleep'])) {
@@ -301,32 +323,53 @@ class Scheduler
         // Cualquier otro valor: re-schedule inmediato
     }
 
-    private function hasOnlySleepingTasks(): bool
+    /**
+     * Clasifica el estado global cuando no hubo progreso:
+     *  - 'paused'   : al menos una tarea pausada, ninguna activa
+     *  - 'sleeping' : todas dormidas (con wakeAt) o esperando promises resueltas
+     *  - 'promises' : solo promises pendientes (sin timers)
+     *  - 'active'   : hay tareas listas para avanzar (no debería ocurrir si !progress)
+     */
+    private function classifyIdleState(): string
     {
         if (empty($this->tasks)) {
-            return false;
+            return 'paused';
         }
+
+        $anyPaused = false;
+        $anySleeping = false;
+        $anyPromise = false;
+
         foreach ($this->tasks as $t) {
             if ($t['paused']) {
-                return false;
+                $anyPaused = true;
+                continue;
             }
-            // Dormida: tiene wakeAt
             if ($t['wakeAt'] !== null) {
+                $anySleeping = true;
                 continue;
             }
-            // Esperando Promise pendiente: también está "bloqueada"
-            if ($t['waitPromise'] !== null && $t['waitPromise']->isPending()) {
+            if ($t['waitPromise'] !== null) {
+                $anyPromise = true;
                 continue;
             }
-            // Cualquier otra cosa: hay progreso posible
-            return false;
+            // Tarea lista para correr
+            return 'active';
         }
-        return true;
+
+        // Prioridad: si hay pausadas pero también dormidas/promesas, seguimos avanzando
+        if ($anySleeping) {
+            return 'sleeping';
+        }
+        if ($anyPromise) {
+            return 'promises';
+        }
+        if ($anyPaused) {
+            return 'paused';
+        }
+        return 'paused';
     }
-    
-    
-    
-    
+
     private function sleepUntilNextWake(): void
     {
         $next = null;
@@ -335,12 +378,28 @@ class Scheduler
                 $next = $next === null ? $t['wakeAt'] : min($next, $t['wakeAt']);
             }
         }
+
         if ($next === null) {
-            // Solo hay promises pendientes: ceder un poco para no busy-wait brutal
-            usleep(1000); // 1ms
+            // No hay timers: ceder corto para permitir resolución de promises
+            usleep((int) ($this->idleSpinInterval * 1_000_000));
             return;
         }
+
+        // Si hay promises pendientes, no dormir más de idleSpinInterval
+        // para reaccionar si se resuelven externamente.
+        $hasPendingPromise = false;
+        foreach ($this->tasks as $t) {
+            if ($t['waitPromise'] !== null && $t['waitPromise']->isPending()) {
+                $hasPendingPromise = true;
+                break;
+            }
+        }
+
         $delta = $next - microtime(true);
+        if ($hasPendingPromise && $delta > $this->idleSpinInterval) {
+            $delta = $this->idleSpinInterval;
+        }
+
         if ($delta > 0) {
             usleep((int) ($delta * 1_000_000));
         }

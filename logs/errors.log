@@ -1,9 +1,1 @@
-[2026-11-08 20:20:25] Code: 5000 | Message: Error: interno del servidor | Details: {"exception":"Error interno del servidor.Error: El campo 'usuario.cedula' no est\u00e1 incluido en el arreglo ."} | User: 309309 | IP: 127.0.0.1
-[2026-11-09 16:43:53] Code: 5000 | Message: Error interno del servidor | Details: {"exception":"syntax error, unexpected token \",\", expecting \"]\""} | User: guest | IP: 127.0.0.1
-[2026-11-09 16:44:06] Code: 4001 | Message: Error: 404 Not Found | Details: {"exception":"404 Not Founden no se encontro la ruta "} | User: guest | IP: unknown
-[2026-11-09 16:45:30] Code: 5000 | Message: Error: interno del servidor | Details: {"exception":"Error interno del servidor.Error: El campo 'usuario.cedula' no est\u00e1 incluido en el arreglo ."} | User: 309309 | IP: 127.0.0.1
-[2026-11-09 17:16:48] Code: 4001 | Message: Error: 404 Not Found | Details: {"exception":"404 Not Founden no se encontro la ruta \/pheditor"} | User: 309309 | IP: 127.0.0.1
-[2026-11-09 17:35:15] Code: 5000 | Message: Error interno del servidor | Details: {"exception":"Liki\\Sesion::setCookieParams(): Argument #1 ($options) must be of type array, int given, called in \/data\/data\/com.github.ziracms.pocketphp\/files\/liki\/pheditor.php on line 138"} | User: 309309 | IP: 127.0.0.1
-[2026-11-09 17:35:54] Code: 5000 | Message: Error interno del servidor | Details: {"exception":"Unclosed '(' does not match ']'"} | User: 309309 | IP: 127.0.0.1
-[2026-11-09 17:42:16] Code: 4001 | Message: Error: 404 Not Found | Details: {"exception":"404 Not Founden no se encontro la ruta \/pheditor"} | User: guest | IP: 127.0.0.1
-[2026-11-09 17:43:47] Code: 4001 | Message: Error: 404 Not Found | Details: {"exception":"404 Not Founden no se encontro la ruta \/pheditor"} | User: guest | IP: 127.0.0.1
+[2026-11-15 01:46:43] Code: 5000 | Message: Error: interno del servidor | Details: {"exception":"Error interno del servidor.Error: Demaciados parametros en la ruta \/bdSQLWeb\/tabla?tabla=correo&pagina=1&limit=10&campo="} | User: 309309 | IP: 127.0.0.1

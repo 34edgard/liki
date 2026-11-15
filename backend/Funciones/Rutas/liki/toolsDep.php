@@ -35,8 +35,24 @@ return  function (){
     
     
  Ruta::prefix('/bdSQLWeb',function(){
+    
+    
    Ruta::get('/tablas',[BdSQLWeb::class,'bdSQLWeb']);          
-   Ruta::post('/tablas',[BdSQLWeb::class,'getTabla'],['tabla','campo','limit','pagina']);        
+   Ruta::get('/tabla',[BdSQLWeb::class,'getTabla'],['tabla','campo','limit']);   
+  Ruta::post('/tabla',[BdSQLWeb::class,'getTabla'],['tabla','campo','limit','pagina']);   
+  
+  Ruta::post('/crearTabla',[BdSQLWeb::class,'crearTabla'],['nombre','columnas']);   
+   Ruta::get('/formInsert',[BdSQLWeb::class,'formInsert'],['tabla']);   
+   Ruta::post('/insert',[BdSQLWeb::class,'insert'],['tabla','campo','limit','pagina']);   
+   Ruta::get('/formEdit',[BdSQLWeb::class,'formEdit'],['tabla','pk','id']);   
+   Ruta::post('/update',[BdSQLWeb::class,'update'],['tabla','pk','id','cols']);   
+   Ruta::post('/delete',[BdSQLWeb::class,'delete'],['tabla','pk','id']);   
+   Ruta::post('/dropTabla',[BdSQLWeb::class,'dropTabla'],['tabla']);   
+   
+    
+    
+    
+   
  });      
       
     

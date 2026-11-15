@@ -218,3 +218,63 @@ url: /pheditor/logout?logout=b1cbb1c1e55d26236b90fa2365ea2bb1630b86d3988aab7a729
 metodo: GET
 parametros: logout 
 
+-------------
+url: /pheditor
+metodo: GET
+parametros: 
+
+-------------
+url: /pheditor
+metodo: GET
+parametros: 
+
+-------------
+url: /pheditor
+metodo: GET
+parametros: 
+
+-------------
+url: /pheditor
+metodo: GET
+parametros: 
+
+-------------
+url: /pheditor
+metodo: GET
+parametros: 
+
+-------------
+url: /pheditor
+metodo: GET
+parametros: 
+
+-------------
+url: /pheditor
+metodo: GET
+parametros: 
+
+-------------
+url: /pheditor
+metodo: GET
+parametros: 
+
+-------------
+url: /pheditor
+metodo: GET
+parametros: 
+
+-------------
+url: /pheditor
+metodo: GET
+parametros: 
+
+-------------
+url: /pheditor
+metodo: GET
+parametros: 
+
+-------------
+url: /pheditor/login
+metodo: POST
+parametros: pheditor_password 
+
