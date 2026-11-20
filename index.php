@@ -23,7 +23,8 @@ Ruta::modulo('liki/toolsDep',MODO_DEV,[
     
  ]);
 Ruta::modulo('liki/builders');
-Ruta::modulo('liki/pheditor',MODO_DEV,[
+
+Ruta::modulo('liki/miniVsCode',MODO_DEV,[
     [AuthMiddleware::class,'login'],
     [AuthMiddleware::class,'isAdmin']
 ]);

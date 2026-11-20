@@ -1,6 +1,7 @@
 <?php
 
 namespace Liki\Consola;
+use Liki\Consola\FlorsHttp;
 
 class Flors
 {
@@ -682,6 +683,130 @@ class Flors
         fwrite(STDERR, "[Flors:ERROR] $msg\n");
     }
     
+    // ============================================================
+    // PROVEEDORES
+    // ============================================================
     
+    /**
+     * Devuelve la URL base del proveedor o null si no existe.
+     */
+    private static function urlProveedor(string $proveedor): ?string
+    {
+        $provs = defined('FLORS_PROVEEDORES') ? FLORS_PROVEEDORES : [];
+        if (!isset($provs[$proveedor])) {
+            self::error("Proveedor desconocido: $proveedor");
+            return null;
+        }
+        return rtrim($provs[$proveedor], '/');
+    }
+    
+    /**
+     * Lista los proveedores configurados.
+     */
+    public static function listarProveedores(): array
+    {
+        return defined('FLORS_PROVEEDORES') ? FLORS_PROVEEDORES : [];
+    }
+    
+    /**
+     * Obtiene el índice de paquetes de un proveedor (con caché local).
+     *
+     * @param string $proveedor  Nombre del proveedor (clave de FLORS_PROVEEDORES)
+     * @param int    $ttlSegundos  Tiempo de vida de la caché (0 = forzar descarga)
+     * @return array|null  ['proveedor'=>..., 'generado'=>..., 'paquetes'=>[...]]
+     */
+    public static function obtenerIndice(string $proveedor, int $ttlSegundos = 3600): ?array
+    {
+        $base = self::urlProveedor($proveedor);
+        if ($base === null) {
+            return null;
+        }
+        
+        $cacheDir = FLORS_CACHE_DIR;
+        if (!is_dir($cacheDir)) {
+            mkdir($cacheDir, 0775, true);
+        }
+        $cacheFile = $cacheDir . 'indice_' . preg_replace('/[^a-z0-9_-]/i', '_', $proveedor) . '.json';
+        
+        // Servir desde caché si es fresca
+        if ($ttlSegundos > 0 && file_exists($cacheFile)) {
+            $edad = time() - filemtime($cacheFile);
+            if ($edad < $ttlSegundos) {
+                $data = json_decode(file_get_contents($cacheFile), true);
+                if (is_array($data)) {
+                    self::log("Índice de '$proveedor' desde caché ({$edad}s)");
+                    return $data;
+                }
+            }
+        }
+        
+        self::log("Descargando índice de '$proveedor'...");
+        $data = FlorsHttp::getJson($base . '/index.json');
+        if ($data === null) {
+            self::error("No se pudo obtener index.json de '$proveedor'");
+            // Fallback a caché aunque sea vieja
+            if (file_exists($cacheFile)) {
+                $data = json_decode(file_get_contents($cacheFile), true);
+                if (is_array($data)) {
+                    self::log("Usando caché de índice (obsoleta)");
+                    return $data;
+                }
+            }
+            return null;
+        }
+        
+        file_put_contents($cacheFile, json_encode($data, JSON_PRETTY_PRINT));
+        return $data;
+    }
+    
+    /**
+     * Obtiene info.json de un paquete en un proveedor.
+     */
+    public static function obtenerInfo(string $proveedor, string $paquete): ?array
+    {
+        $base = self::urlProveedor($proveedor);
+        if ($base === null) return null;
+        
+        $url = $base . '/paquetes/' . rawurlencode($paquete) . '/info.json';
+        $data = FlorsHttp::getJson($url);
+        if ($data === null) {
+            self::error("No se pudo obtener info.json de '$paquete' en '$proveedor'");
+        }
+        return $data;
+    }
+    
+    /**
+     * Obtiene la lista de versiones de un paquete.
+     */
+    public static function obtenerVersiones(string $proveedor, string $paquete): ?array
+    {
+        $base = self::urlProveedor($proveedor);
+        if ($base === null) return null;
+        
+        $url = $base . '/paquetes/' . rawurlencode($paquete) . '/versions.json';
+        return FlorsHttp::getJson($url);
+    }
+    
+    /**
+     * Busca un paquete en todos los proveedores (o en uno concreto).
+     *
+     * @return array  ['proveedor' => info_paquete, ...]
+     */
+    public static function buscarEnProveedores(string $paquete, ?string $proveedor = null): array
+    {
+        $resultados = [];
+        $proveedores = $proveedor !== null
+            ? [$proveedor => self::urlProveedor($proveedor)]
+            : self::listarProveedores();
+        
+        foreach ($proveedores as $nombre => $base) {
+            if ($base === null) continue;
+            $info = self::obtenerInfo($nombre, $paquete);
+            if ($info !== null) {
+                $resultados[$nombre] = $info;
+            }
+        }
+        return $resultados;
+    }
 }
 

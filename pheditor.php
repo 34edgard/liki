@@ -1,6 +1,5 @@
 <?php
 
-use Liki\Sesion;
 /*
  * Pheditor
  * PHP file editor
@@ -65,7 +64,7 @@ $asset_versions = [
 $assets = [
     'cdn' => [
         'css' => [
-            'https://cdnjs.cloudflare.com/ajax/libs/bootstrap/' . $asset_versions['bootstrap'] . '/css/bootstrap.min.css',
+            '/frontend/css/bootstrap.min.css',
             'https://cdnjs.cloudflare.com/ajax/libs/jstree/' . $asset_versions['jstree'] . '/themes/default/style.min.css',
             'https://cdnjs.cloudflare.com/ajax/libs/codemirror/' . $asset_versions['codemirror'] . '/codemirror.min.css',
             'https://cdnjs.cloudflare.com/ajax/libs/codemirror/' . $asset_versions['codemirror'] . '/addon/lint/lint.min.css',
@@ -76,6 +75,8 @@ $assets = [
             'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/' . $asset_versions['fontawesome'] . '/css/all.min.css',
         ],
         'js' => [
+            '/frontend/js/jquery.js',
+            '/frontend/js/bootstrap.bundle.min.js',
             'https://cdnjs.cloudflare.com/ajax/libs/jquery/' . $asset_versions['jquery'] . '/jquery.js',
             'https://cdnjs.cloudflare.com/ajax/libs/popper.js/' . $asset_versions['popperjs'] . '/umd/popper.min.js',
             'https://cdnjs.cloudflare.com/ajax/libs/bootstrap/' . $asset_versions['bootstrap'] . '/js/bootstrap.min.js',
@@ -103,7 +104,42 @@ $assets = [
         ],
     ],
     'local' => [
-        
+        'css' => [
+            'node_modules/bootstrap/dist/css/bootstrap.min.css',
+            'node_modules/jstree/dist/themes/default/style.min.css',
+            'node_modules/codemirror/lib/codemirror.css',
+            'node_modules/codemirror/addon/lint/lint.css',
+            'node_modules/codemirror/addon/dialog/dialog.css',
+            'node_modules/codemirror//theme/monokai.css',
+            empty(EDITOR_THEME) ? '' : 'node_modules/codemirror/theme/' . EDITOR_THEME . '.css',
+            'node_modules/izitoast/dist/css/iziToast.min.css',
+            'node_modules/@fortawesome/fontawesome-free/css/all.min.css',
+        ],
+        'js' => [
+            'node_modules/jquery/dist/jquery.min.js',
+            'node_modules/bootstrap/dist/js/bootstrap.bundle.min.js',
+            'node_modules/jstree/dist/jstree.min.js',
+            'node_modules/codemirror/lib/codemirror.js',
+            'node_modules/codemirror/mode/javascript/javascript.js',
+            'node_modules/codemirror/mode/css/css.js',
+            'node_modules/codemirror/mode/php/php.js',
+            'node_modules/codemirror/mode/xml/xml.js',
+            'node_modules/codemirror/mode/htmlmixed/htmlmixed.js',
+            'node_modules/codemirror/mode/markdown/markdown.js',
+            'node_modules/codemirror/mode/clike/clike.js',
+            'node_modules/jshint/dist/jshint.js',
+            // 'node_modules/jsonlint/lib/jsonlint.js',
+            'node_modules/codemirror/addon/lint/lint.js',
+            'node_modules/codemirror/addon/lint/javascript-lint.js',
+            // 'node_modules/codemirror/addon/lint/json-lint.js',
+            'node_modules/codemirror/addon/lint/css-lint.js',
+            'node_modules/codemirror/addon/search/search.js',
+            'node_modules/codemirror/addon/search/searchcursor.js',
+            'node_modules/codemirror/addon/search/jump-to-line.js',
+            'node_modules/codemirror/addon/dialog/dialog.js',
+            'node_modules/izitoast/dist/js/iziToast.min.js',
+            'node_modules/js-sha512/build/sha512.min.js'
+        ],
     ],
 ];
 
@@ -135,9 +171,9 @@ if (file_exists(LOG_FILE)) {
     }
 }
 
-sesion::setCookieParams([86400, dirname($_SERVER['REQUEST_URI'])]);
-sesion::name('pheditor');
-sesion::init();
+session_set_cookie_params(86400, dirname($_SERVER['REQUEST_URI']));
+session_name('pheditor');
+session_start();
 
 if (empty(PASSWORD) === false && (isset($_SESSION['pheditor_admin'], $_SESSION['pheditor_password']) === false || $_SESSION['pheditor_admin'] !== true || $_SESSION['pheditor_password'] != PASSWORD)) {
     if (isset($_POST['pheditor_password']) && empty($_POST['pheditor_password']) === false) {
@@ -172,7 +208,7 @@ if (empty(PASSWORD) === false && (isset($_SESSION['pheditor_admin'], $_SESSION['
 
     die('
     <script src="/htmx/js"></script>
-    <title>Pheditor</title><form  hx-post="/pheditor/login" hx-trigger="submit"><div style="text-align:center"><h1><a href="http://github.com/pheditor/pheditor" target="_blank" title="PHP file editor" style="color:#444;text-decoration:none" tabindex="3">Pheditor</a></h1>' . (isset($error) ? '<p style="color:#dd0000">' . $error . '</p>' : null) . '<input id="pheditor_password" name="pheditor_password" type="password" value="" placeholder="Password&hellip;" tabindex="1"><br><br><input type="submit" value="Login" tabindex="2"></div></form><script type="text/javascript">document.getElementById("pheditor_password").focus();</script>');
+    <title>Pheditor</title><form  hx-post="/pheditor.php" hx-trigger="submit"><div style="text-align:center"><h1><a href="http://github.com/pheditor/pheditor" target="_blank" title="PHP file editor" style="color:#444;text-decoration:none" tabindex="3">Pheditor</a></h1>' . (isset($error) ? '<p style="color:#dd0000">' . $error . '</p>' : null) . '<input id="pheditor_password" name="pheditor_password" type="password" value="" placeholder="Password&hellip;" tabindex="1"><br><br><input type="submit" value="Login" tabindex="2"></div></form><script type="text/javascript">document.getElementById("pheditor_password").focus();</script>');
 }
 
 if (isset($_GET['logout'])) {
@@ -182,7 +218,7 @@ if (isset($_GET['logout'])) {
         session_destroy();
     }
 
-    redirect('/pheditor');
+    redirect();
 }
 
 $permissions = explode(',', PERMISSIONS);
@@ -1837,7 +1873,7 @@ $_SESSION['pheditor_token'] = bin2hex(random_bytes(32));
                         <label class="form-check-label" for="dark_mode"><i class="far fa-moon"></i></label>
                     </div>
 
-                    <?php if (in_array('changepassword', $permissions)) { ?><a href="javascript:void(0);" class="change-password btn btn-sm btn-primary"><i class="fas fa-key"></i></a> &nbsp; <?php } ?><a href="/pheditor/logout?logout=<?= $_SESSION['pheditor_token'] ?>" class="btn btn-sm btn-danger"><i class="fas fa-sign-out-alt"></i></a>
+                    <?php if (in_array('changepassword', $permissions)) { ?><a href="javascript:void(0);" class="change-password btn btn-sm btn-primary"><i class="fas fa-key"></i></a> &nbsp; <?php } ?><a href="<?= $_SERVER['SCRIPT_NAME'] ?>?logout=<?= $_SESSION['pheditor_token'] ?>" class="btn btn-sm btn-danger"><i class="fas fa-sign-out-alt"></i></a>
                 </div>
             </div>
         </div>

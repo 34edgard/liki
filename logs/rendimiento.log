@@ -4728,3 +4728,483 @@ url: /bdSQLWeb/tabla
 El proceso tomó: 0.046869 segundos.
 Memoria usada: 0.4 MB
 
+------------------------------------
+url: /index.php
+El proceso tomó: 0.10975 segundos.
+Memoria usada: 0.36 MB
+
+------------------------------------
+url: /LoadComponets/js
+El proceso tomó: 0.026773 segundos.
+Memoria usada: 0.28 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.028535 segundos.
+Memoria usada: 0.33 MB
+
+------------------------------------
+url: /repuestas/js
+El proceso tomó: 0.025137 segundos.
+Memoria usada: 0.28 MB
+
+------------------------------------
+url: /index.php
+El proceso tomó: 0.05109 segundos.
+Memoria usada: 0.36 MB
+
+------------------------------------
+url: /LoadComponets/js
+El proceso tomó: 0.021374 segundos.
+Memoria usada: 0.28 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.024324 segundos.
+Memoria usada: 0.33 MB
+
+------------------------------------
+url: /repuestas/js
+El proceso tomó: 0.021471 segundos.
+Memoria usada: 0.28 MB
+
+------------------------------------
+url: /iniciar/sesion
+El proceso tomó: 1.419012 segundos.
+Memoria usada: 0.42 MB
+
+------------------------------------
+url: /index.php
+El proceso tomó: 0.072524 segundos.
+Memoria usada: 0.7 MB
+
+------------------------------------
+url: /LoadComponets/js
+El proceso tomó: 0.064727 segundos.
+Memoria usada: 0.59 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.058601 segundos.
+Memoria usada: 0.65 MB
+
+------------------------------------
+url: /repuestas/js
+El proceso tomó: 0.0598 segundos.
+Memoria usada: 0.59 MB
+
+------------------------------------
+url: /iniciar/sesion
+El proceso tomó: 1.39005 segundos.
+Memoria usada: 0.79 MB
+
+------------------------------------
+url: /inicio
+El proceso tomó: 0.063683 segundos.
+Memoria usada: 0.7 MB
+
+------------------------------------
+url: /estilos/css
+El proceso tomó: 0.049258 segundos.
+Memoria usada: 0.59 MB
+
+------------------------------------
+url: /LoadComponets/js
+El proceso tomó: 0.048035 segundos.
+Memoria usada: 0.59 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.049969 segundos.
+Memoria usada: 0.65 MB
+
+------------------------------------
+url: /Administrar
+El proceso tomó: 0.067858 segundos.
+Memoria usada: 0.73 MB
+
+------------------------------------
+url: /dep/css
+El proceso tomó: 0.067086 segundos.
+Memoria usada: 0.6 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.062594 segundos.
+Memoria usada: 0.65 MB
+
+------------------------------------
+url: /dep/js
+El proceso tomó: 0.065856 segundos.
+Memoria usada: 0.59 MB
+
+------------------------------------
+url: /usuario/rol?rol=
+El proceso tomó: 0.126153 segundos.
+Memoria usada: 0.82 MB
+
+------------------------------------
+url: /usuario/list
+El proceso tomó: 0.108359 segundos.
+Memoria usada: 0.79 MB
+
+------------------------------------
+url: /rs/
+El proceso tomó: 0.055609 segundos.
+Memoria usada: 0.56 MB
+
+------------------------------------
+url: /rendimiento/
+El proceso tomó: 0.073086 segundos.
+Memoria usada: 0.56 MB
+
+------------------------------------
+url: /testing/rutas
+El proceso tomó: 0.054749 segundos.
+Memoria usada: 0.58 MB
+
+------------------------------------
+url: /bdSQLWeb/tablas
+El proceso tomó: 0.069707 segundos.
+Memoria usada: 0.57 MB
+
+------------------------------------
+url: /pages
+El proceso tomó: 0.056941 segundos.
+Memoria usada: 0.56 MB
+
+------------------------------------
+url: /Terminal/interfaz
+El proceso tomó: 0.057015 segundos.
+Memoria usada: 0.59 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.056632 segundos.
+Memoria usada: 0.65 MB
+
+------------------------------------
+url: /Administrar
+El proceso tomó: 0.081759 segundos.
+Memoria usada: 0.74 MB
+
+------------------------------------
+url: /dep/css
+El proceso tomó: 0.067174 segundos.
+Memoria usada: 0.6 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.076868 segundos.
+Memoria usada: 0.65 MB
+
+------------------------------------
+url: /dep/js
+El proceso tomó: 0.066306 segundos.
+Memoria usada: 0.6 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.107778 segundos.
+Memoria usada: 0.65 MB
+
+------------------------------------
+url: /usuario/rol?rol=
+El proceso tomó: 0.114149 segundos.
+Memoria usada: 0.83 MB
+
+------------------------------------
+url: /usuario/list
+El proceso tomó: 0.087742 segundos.
+Memoria usada: 0.8 MB
+
+------------------------------------
+url: /rs/
+El proceso tomó: 0.052162 segundos.
+Memoria usada: 0.56 MB
+
+------------------------------------
+url: /rendimiento/
+El proceso tomó: 0.063152 segundos.
+Memoria usada: 0.56 MB
+
+------------------------------------
+url: /testing/rutas
+El proceso tomó: 0.053721 segundos.
+Memoria usada: 0.59 MB
+
+------------------------------------
+url: /bdSQLWeb/tablas
+El proceso tomó: 0.067302 segundos.
+Memoria usada: 0.58 MB
+
+------------------------------------
+url: /pages
+El proceso tomó: 0.049694 segundos.
+Memoria usada: 0.56 MB
+
+------------------------------------
+url: /Terminal/interfaz
+El proceso tomó: 0.055315 segundos.
+Memoria usada: 0.6 MB
+
+------------------------------------
+url: /editor
+El proceso tomó: 0.075715 segundos.
+Memoria usada: 0.56 MB
+
+------------------------------------
+url: /editor
+El proceso tomó: 0.061915 segundos.
+Memoria usada: 0.56 MB
+
+------------------------------------
+url: /editor/css
+El proceso tomó: 0.086587 segundos.
+Memoria usada: 0.6 MB
+
+------------------------------------
+url: /editor/js
+El proceso tomó: 0.122145 segundos.
+Memoria usada: 0.61 MB
+
+------------------------------------
+url: /index.php
+El proceso tomó: 0.114975 segundos.
+Memoria usada: 0.36 MB
+
+------------------------------------
+url: /LoadComponets/js
+El proceso tomó: 0.025489 segundos.
+Memoria usada: 0.28 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.028973 segundos.
+Memoria usada: 0.34 MB
+
+------------------------------------
+url: /repuestas/js
+El proceso tomó: 0.032382 segundos.
+Memoria usada: 0.29 MB
+
+------------------------------------
+url: /iniciar/sesion
+El proceso tomó: 1.445341 segundos.
+Memoria usada: 0.43 MB
+
+------------------------------------
+url: /inicio
+El proceso tomó: 0.104282 segundos.
+Memoria usada: 0.71 MB
+
+------------------------------------
+url: /estilos/css
+El proceso tomó: 0.052439 segundos.
+Memoria usada: 0.6 MB
+
+------------------------------------
+url: /LoadComponets/js
+El proceso tomó: 0.050384 segundos.
+Memoria usada: 0.6 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.053653 segundos.
+Memoria usada: 0.65 MB
+
+------------------------------------
+url: /editor
+El proceso tomó: 0.048498 segundos.
+Memoria usada: 0.56 MB
+
+------------------------------------
+url: /editor/css
+El proceso tomó: 0.054165 segundos.
+Memoria usada: 0.6 MB
+
+------------------------------------
+url: /editor/js
+El proceso tomó: 0.054128 segundos.
+Memoria usada: 0.61 MB
+
+------------------------------------
+url: /editor/tree
+El proceso tomó: 0.074207 segundos.
+Memoria usada: 0.56 MB
+
+------------------------------------
+url: /editor
+El proceso tomó: 0.069208 segundos.
+Memoria usada: 0.56 MB
+
+------------------------------------
+url: /editor/css
+El proceso tomó: 0.113977 segundos.
+Memoria usada: 0.6 MB
+
+------------------------------------
+url: /editor/js
+El proceso tomó: 0.078329 segundos.
+Memoria usada: 0.61 MB
+
+------------------------------------
+url: /editor/tree
+El proceso tomó: 0.065748 segundos.
+Memoria usada: 0.56 MB
+
+------------------------------------
+url: /editor/plugins
+El proceso tomó: 0.10327 segundos.
+Memoria usada: 0.56 MB
+
+------------------------------------
+url: /editor
+El proceso tomó: 0.077253 segundos.
+Memoria usada: 0.56 MB
+
+------------------------------------
+url: /editor/css
+El proceso tomó: 0.073605 segundos.
+Memoria usada: 0.6 MB
+
+------------------------------------
+url: /editor/js
+El proceso tomó: 0.077243 segundos.
+Memoria usada: 0.61 MB
+
+------------------------------------
+url: /editor/tree
+El proceso tomó: 0.097276 segundos.
+Memoria usada: 0.57 MB
+
+------------------------------------
+url: /editor/plugins
+El proceso tomó: 0.095118 segundos.
+Memoria usada: 0.57 MB
+
+------------------------------------
+url: /editor/create
+El proceso tomó: 0.088052 segundos.
+Memoria usada: 0.57 MB
+
+------------------------------------
+url: /editor/create
+El proceso tomó: 0.114786 segundos.
+Memoria usada: 0.57 MB
+
+------------------------------------
+url: /editor
+El proceso tomó: 0.072734 segundos.
+Memoria usada: 0.57 MB
+
+------------------------------------
+url: /editor/css
+El proceso tomó: 0.081665 segundos.
+Memoria usada: 0.6 MB
+
+------------------------------------
+url: /editor/js
+El proceso tomó: 0.073233 segundos.
+Memoria usada: 0.61 MB
+
+------------------------------------
+url: /editor/tree
+El proceso tomó: 0.084808 segundos.
+Memoria usada: 0.57 MB
+
+------------------------------------
+url: /editor/plugins
+El proceso tomó: 0.069731 segundos.
+Memoria usada: 0.57 MB
+
+------------------------------------
+url: /editor
+El proceso tomó: 0.082487 segundos.
+Memoria usada: 0.57 MB
+
+------------------------------------
+url: /editor/css
+El proceso tomó: 0.07835 segundos.
+Memoria usada: 0.6 MB
+
+------------------------------------
+url: /editor/js
+El proceso tomó: 0.065314 segundos.
+Memoria usada: 0.61 MB
+
+------------------------------------
+url: /editor/tree
+El proceso tomó: 0.088726 segundos.
+Memoria usada: 0.57 MB
+
+------------------------------------
+url: /editor/plugins
+El proceso tomó: 0.072268 segundos.
+Memoria usada: 0.57 MB
+
+------------------------------------
+url: /editor
+El proceso tomó: 0.101549 segundos.
+Memoria usada: 0.57 MB
+
+------------------------------------
+url: /editor/css
+El proceso tomó: 0.072712 segundos.
+Memoria usada: 0.6 MB
+
+------------------------------------
+url: /editor/js
+El proceso tomó: 0.066422 segundos.
+Memoria usada: 0.61 MB
+
+------------------------------------
+url: /editor/tree
+El proceso tomó: 0.082294 segundos.
+Memoria usada: 0.57 MB
+
+------------------------------------
+url: /editor/plugins
+El proceso tomó: 0.067243 segundos.
+Memoria usada: 0.57 MB
+
+------------------------------------
+url: /editor
+El proceso tomó: 0.067257 segundos.
+Memoria usada: 0.57 MB
+
+------------------------------------
+url: /editor/css
+El proceso tomó: 0.071788 segundos.
+Memoria usada: 0.6 MB
+
+------------------------------------
+url: /editor/js
+El proceso tomó: 0.060738 segundos.
+Memoria usada: 0.61 MB
+
+------------------------------------
+url: /editor/tree
+El proceso tomó: 0.087113 segundos.
+Memoria usada: 0.57 MB
+
+------------------------------------
+url: /editor/plugins
+El proceso tomó: 0.105747 segundos.
+Memoria usada: 0.57 MB
+
+------------------------------------
+url: /editor/create
+El proceso tomó: 0.068656 segundos.
+Memoria usada: 0.57 MB
+
+------------------------------------
+url: /editor/create
+El proceso tomó: 0.100982 segundos.
+Memoria usada: 0.57 MB
+
+------------------------------------
+url: /editor/tree
+El proceso tomó: 0.067848 segundos.
+Memoria usada: 0.57 MB
+

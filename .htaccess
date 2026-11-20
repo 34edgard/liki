@@ -1,5 +1,5 @@
 RewriteEngine On
-RewriteBase /
+# RewriteBase /
 
 # Redirige todas las peticiones que no sean a archivos o directorios existentes
 # al archivo index.php

@@ -278,3 +278,13 @@ url: /pheditor/login
 metodo: POST
 parametros: pheditor_password 
 
+-------------
+url: /pheditor
+metodo: GET
+parametros: 
+
+-------------
+url: /pheditor
+metodo: GET
+parametros: 
+
