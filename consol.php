@@ -15,9 +15,13 @@ $comandos = DelegateFunction::loadData('Tools/Terminal');
 if ($argc < 2) {
     echo "Uso: php consol.php [comando] [nombre] [extras]\n";
     echo "comandos: \n\n ";
+    $titulo = '';
     foreach($comandos as $nombre => $comando){
+        if($titulo != $nombre) $titulo = $nombre;
+        echo "\ncomandos: [ ".$titulo." ]\n\n";
         foreach($comando as $accion => $accionExec ){
-        echo ' -'.$nombre.':'.$accion."\n";
+            
+        echo ' - '.$nombre.':'.$accion."\n";
         }
     }
     exit(1);

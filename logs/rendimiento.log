@@ -5208,3 +5208,43 @@ url: /editor/tree
 El proceso tomó: 0.067848 segundos.
 Memoria usada: 0.57 MB
 
+------------------------------------
+url: /index.php
+El proceso tomó: 0.069338 segundos.
+Memoria usada: 0.37 MB
+
+------------------------------------
+url: /LoadComponets/js
+El proceso tomó: 0.026015 segundos.
+Memoria usada: 0.29 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.035395 segundos.
+Memoria usada: 0.34 MB
+
+------------------------------------
+url: /repuestas/js
+El proceso tomó: 0.046048 segundos.
+Memoria usada: 0.29 MB
+
+------------------------------------
+url: /
+El proceso tomó: 0.027977 segundos.
+Memoria usada: 0.37 MB
+
+------------------------------------
+url: /LoadComponets/js
+El proceso tomó: 0.019639 segundos.
+Memoria usada: 0.29 MB
+
+------------------------------------
+url: /htmx/js
+El proceso tomó: 0.020512 segundos.
+Memoria usada: 0.34 MB
+
+------------------------------------
+url: /repuestas/js
+El proceso tomó: 0.020026 segundos.
+Memoria usada: 0.29 MB
+
