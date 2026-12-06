@@ -2,9 +2,9 @@
 
 ## ¿Que es LIKI?
 
-liki es un Framework de php, minimalista y ligero, creado para desarrollar aplicaciones web, crear api-rest, 
-proyectos academicos, desarrollo de NVP (producto minimo viable), puede combinarse con php desktop para crear
-aplicaciones de escritorio  .
+liki es un Framework de php, minimalista y ligero, creado para desarrollar aplicaciones web, microservisios, crear api-rest, 
+proyectos academicos, desarrollo de MVP (producto minimo viable), puede combinarse con php desktop para crear
+aplicaciones de escritorio, enseñar php/http, Herramientas internas/admin panel , backend para apps moviles/loT, aplicaciones offline-first/PWA (en zonas con mala conectividad) .
 
 ## Enfoque de Liki
 
@@ -15,9 +15,9 @@ laravel o que esten trabajando en un entorno con recursos limitados como servido
 
 ## Lo que ofrece Liki 
 
-liki ofrece un marco de trabajo basicas para el desarrollo rapido de pequeñas web, mvp o api-rest, muy similar a framework como 
-laravel, pero en un tamaño mas reducido y sin dependecias externas
-
+liki ofrece un conjunto de herramientas integradas y varias caracteristicas que ofrecen los frameworks mas grandes
+pero implementadas sin dependencias y optimizadas para entornos con recursos limitados. 
+Permitiendo tener un IDE + marco de trabjo que funciona con solo PHP 
 
 ## Características principales:
 
@@ -41,8 +41,12 @@ crear graficos simples
  PHP v8.0.1 o mayor (recomendada)
 
 ## Estructura del proyecto:
-Explicar brevemente frontend/ y backend/
-
+Explicar brevemente
+ baseDeDatos/ => 
+ frontend/    => todo lo que tiene que ver con vistas
+ docs/        => aqui va toda la documentacion
+ backend/     => logica de negocio, nucleo de liki 
+ 
 
 ## sistema de plantillas llamado Flow template
 
