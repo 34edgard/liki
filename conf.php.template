@@ -36,6 +36,27 @@ const FLORS_FILE = './docs/flors.json';
 const STRUCT_DIR = './docs/struct/';  
 
 
+/**
+ * Proveedores de paquetes.
+ * Cada proveedor tiene un nombre => URL base SIN barra final.
+ * El gestor añadirá las rutas de la API (ver docs) automáticamente.
+ */
+const FLORS_PROVEEDORES = [
+    'liki'    => 'https://paquetes.liki.dev',
+    'comunidad' => 'https://flors.comunidad-php.org',
+    'local'   => 'http://localhost:8080/flors-api',
+];
+
+// Timeout en segundos para peticiones HTTP
+const FLORS_HTTP_TIMEOUT =  30;
+
+// Directorio de caché local del índice de proveedores
+const FLORS_CACHE_DIR = STRUCT_DIR . 'cache/';
+
+
+
+
+
 
 
 const ERROR_RESPONSE_TYPE =  'json'; // 'json, html, xml'  
@@ -49,8 +70,11 @@ const ERROR_EMAIL_TO = 'admin@example.com';
 const ERROR_HTTP_CODES = true; // 
 
 
+// configuracio  de procesadores
+const PROSESADOR_DIR = __DIR__.'/backend/Procesadores/bin/';
 
-const MODO_DEV = false;
+
+const MODO_DEV = true;
 
 
 const CONF_PROTECTOR = [
@@ -61,6 +85,6 @@ const CONF_PROTECTOR = [
     'storage_dir'         => './logs'
 ];
 
-
+const DIR =__DIR__;
 if(file_exists('./vendor/autoload.php'))
     include "./vendor/autoload.php";
