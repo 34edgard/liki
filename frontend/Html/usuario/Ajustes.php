@@ -13,11 +13,24 @@ use Middleware\AuthMiddleware as Auth;
         <button type="button" class="nav-link " data-bs-toggle="tab" data-bs-target="#general" role="tab" aria-selected="true">reguistro de usuarios</button>
       </li>
       <?php endif ?>
-
+    <li class="nav-item" role="presentation">
+      <button type="button" class="nav-link " data-bs-toggle="tab" data-bs-target="#estadisticas" role="tab" aria-selected="true">estadisticas</button>
+    </li>
+ <li class="nav-item" role="presentation">
+   <button type="button" class="nav-link " data-bs-toggle="tab" data-bs-target="#notas" role="tab" aria-selected="true">notas</button>
+ </li>
   </ul>
 
   <div class="tab-content" role="tablist">
-    <?php if (Auth::isAdmin() ||  Auth::isDev()):
+
+  <div class="tab-pane  table-responsive" id="estadisticas" role="tabpanel">
+ estadisticas
+ </div>
+<div class="tab-pane  table-responsive" id="notas" role="tabpanel">
+notas
+</div>
+
+  <?php if (Auth::isAdmin() ||  Auth::isDev()):
       ?>
       <div class="tab-pane  table-responsive" id="general" role="tabpanel">
      <form 

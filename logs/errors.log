@@ -20,3 +20,25 @@
 [2026-11-19 12:46:27] Code: 5000 | Message: Error interno del servidor | Details: {"exception":"Too few arguments to function Liki\\Tools\\CodeEditor::Liki\\Tools\\{closure}(), 0 passed and exactly 1 expected"} | User: 309309 | IP: 127.0.0.1
 [2026-11-19 12:48:13] Code: 4001 | Message: Error: 404 Not Found | Details: {"exception":"404 Not Founden no se encontro la ruta \/editortree"} | User: 309309 | IP: 127.0.0.1
 [2026-11-19 12:48:15] Code: 4001 | Message: Error: 404 Not Found | Details: {"exception":"404 Not Founden no se encontro la ruta \/editortree"} | User: 309309 | IP: 127.0.0.1
+[2026-12-17 12:58:20] Code: 4001 | Message: Error: 404 Not Found | Details: {"exception":"404 Not Founden no se encontro la ruta \/canvas\/LikiCv\/js"} | User: 390390 | IP: 127.0.0.1
+[2026-12-17 12:58:20] Code: 4001 | Message: Error: 404 Not Found | Details: {"exception":"404 Not Founden no se encontro la ruta \/canvas\/liki-chart\/js"} | User: 390390 | IP: 127.0.0.1
+[2026-12-17 12:58:20] Code: 4001 | Message: Error: 404 Not Found | Details: {"exception":"404 Not Founden no se encontro la ruta \/pheditor"} | User: 390390 | IP: 127.0.0.1
+[2026-12-17 12:58:21] Code: 4001 | Message: Error: 404 Not Found | Details: {"exception":"404 Not Founden no se encontro la ruta \/rs\/"} | User: 390390 | IP: 127.0.0.1
+[2026-12-17 12:58:21] Code: 4001 | Message: Error: 404 Not Found | Details: {"exception":"404 Not Founden no se encontro la ruta \/rendimiento\/"} | User: 390390 | IP: 127.0.0.1
+[2026-12-17 12:58:21] Code: 4001 | Message: Error: 404 Not Found | Details: {"exception":"404 Not Founden no se encontro la ruta \/testing\/rutas"} | User: 390390 | IP: 127.0.0.1
+[2026-12-17 12:58:21] Code: 4001 | Message: Error: 404 Not Found | Details: {"exception":"404 Not Founden no se encontro la ruta \/bdSQLWeb\/tablas"} | User: 390390 | IP: 127.0.0.1
+[2026-12-17 12:58:21] Code: 4001 | Message: Error: 404 Not Found | Details: {"exception":"404 Not Founden no se encontro la ruta \/pages"} | User: 390390 | IP: 127.0.0.1
+[2026-12-17 12:58:21] Code: 4001 | Message: Error: 404 Not Found | Details: {"exception":"404 Not Founden no se encontro la ruta \/Terminal\/interfaz"} | User: 390390 | IP: 127.0.0.1
+[2026-12-17 12:58:48] Code: 4001 | Message: Error: 404 Not Found | Details: {"exception":"404 Not Founden no se encontro la ruta \/canvas\/LikiCv\/js"} | User: 309309 | IP: 127.0.0.1
+[2026-12-17 12:58:48] Code: 4001 | Message: Error: 404 Not Found | Details: {"exception":"404 Not Founden no se encontro la ruta \/canvas\/liki-chart\/js"} | User: 309309 | IP: 127.0.0.1
+[2026-12-17 12:58:48] Code: 4001 | Message: Error: 404 Not Found | Details: {"exception":"404 Not Founden no se encontro la ruta \/pheditor"} | User: 309309 | IP: 127.0.0.1
+[2026-12-17 13:03:42] Code: 4001 | Message: Error: 404 Not Found | Details: {"exception":"404 Not Founden no se encontro la ruta \/Administrarl"} | User: 309309 | IP: 127.0.0.1
+[2026-12-17 13:03:43] Code: 4001 | Message: Error: 404 Not Found | Details: {"exception":"404 Not Founden no se encontro la ruta \/canvas\/LikiCv\/js"} | User: guest | IP: 127.0.0.1
+[2026-12-17 13:03:43] Code: 4001 | Message: Error: 404 Not Found | Details: {"exception":"404 Not Founden no se encontro la ruta \/canvas\/liki-chart\/js"} | User: guest | IP: 127.0.0.1
+[2026-12-17 13:03:43] Code: 4001 | Message: Error: 404 Not Found | Details: {"exception":"404 Not Founden no se encontro la ruta \/pheditor"} | User: guest | IP: 127.0.0.1
+[2026-12-17 13:03:49] Code: 4001 | Message: Error: 404 Not Found | Details: {"exception":"404 Not Founden no se encontro la ruta \/canvas\/LikiCv\/js"} | User: guest | IP: 127.0.0.1
+[2026-12-17 13:03:49] Code: 4001 | Message: Error: 404 Not Found | Details: {"exception":"404 Not Founden no se encontro la ruta \/canvas\/liki-chart\/js"} | User: guest | IP: 127.0.0.1
+[2026-12-17 13:03:49] Code: 4001 | Message: Error: 404 Not Found | Details: {"exception":"404 Not Founden no se encontro la ruta \/pheditor"} | User: guest | IP: 127.0.0.1
+[2026-12-17 13:04:15] Code: 4001 | Message: Error: 404 Not Found | Details: {"exception":"404 Not Founden no se encontro la ruta \/canvas\/LikiCv\/js"} | User: 309309 | IP: 127.0.0.1
+[2026-12-17 13:04:15] Code: 4001 | Message: Error: 404 Not Found | Details: {"exception":"404 Not Founden no se encontro la ruta \/canvas\/liki-chart\/js"} | User: 309309 | IP: 127.0.0.1
+[2026-12-17 13:04:15] Code: 4001 | Message: Error: 404 Not Found | Details: {"exception":"404 Not Founden no se encontro la ruta \/pheditor"} | User: 309309 | IP: 127.0.0.1
